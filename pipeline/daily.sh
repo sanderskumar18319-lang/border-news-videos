@@ -50,4 +50,6 @@ URL="https://raw.githubusercontent.com/$OWNER_REPO/$BR/video.mp4"
 for i in 1 2 3 4 5 6; do
   CODE=$(curl -s -o /dev/null -w "%{http_code}" -I "$URL"); [ "$CODE" = "200" ] && break; sleep 10
 done
+cp "$P/public/chapters.txt" "$OUT/chapters.txt"
+echo "CHAPTERS_FILE=$OUT/chapters.txt"
 echo "RAW_URL=$URL"

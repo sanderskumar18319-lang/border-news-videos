@@ -193,6 +193,16 @@ def main(ep_path):
         "outroStart": starts[-1][0], "total": round(total, 2), "items": items,
     }
     json.dump(data, open(os.path.join(HERE, "src", "data.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # YouTube chapters (first must be 0:00, each >= 10 s)
+    def ts(sec):
+        sec = max(0, int(sec)); return f"{sec // 60}:{sec % 60:02d}"
+    ch = ["0:00 आज की बड़ी ख़बरें"]
+    last = 0
+    for it in items:
+        t0 = it["start"] - 0.3
+        if t0 - last >= 10:
+            ch.append(f"{ts(t0)} {it['headline']}"); last = t0
+    open(os.path.join(PUB, "chapters.txt"), "w", encoding="utf-8").write("\n".join(ch) + "\n")
     missing = [i["n"] for i in items if not i["photoFile"]]
     print(f"OK total {total:.1f}s; items without photo: {missing}")
 
