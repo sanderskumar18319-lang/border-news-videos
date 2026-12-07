@@ -1,0 +1,18 @@
+{
+  "name": "border-news-pipeline",
+  "private": true,
+  "scripts": {
+    "render": "remotion render src/index.ts Duniya"
+  },
+  "dependencies": {
+    "@fontsource/mukta": "^5.3.1",
+    "@remotion/cli": "^4.0.548",
+    "d3-geo": "^3.1.2",
+    "i18n-iso-countries": "^7.14.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.548",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

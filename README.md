@@ -1,1 +1,8 @@
-# border-news-videos
+# Border News — daily auto video
+
+Daily flow (run by a scheduled Claude task):
+1. Write `episodes/YYYY-MM-DD.json` (20 world stories, Hindi voice lines + on-screen metadata). Earlier episode files = covered-story log, never repeat.
+2. `bash pipeline/daily.sh YYYY-MM-DD` → Hindi voice (edge-tts), Wikipedia photos, Remotion render 1920x1080, pushes the MP4 to branch `video-YYYY-MM-DD`, prints `RAW_URL`.
+3. Upload RAW_URL to YouTube (Zapier YouTube "Upload Video"), then delete the `video-*` branch.
+
+Template: `pipeline/src/Duniya.tsx` (dark navy news style: silent photo montage → logo/title intro → per story map+leader half / photo half, red Hindi headline, English TOP NEWS ticker → follow CTA). Voice only, no music/SFX/captions.

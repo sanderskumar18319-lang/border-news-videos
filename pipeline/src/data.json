@@ -1,0 +1,363 @@
+{
+ "date_hi": "7 दिसंबर 2026",
+ "date_en": "07 DEC 2026",
+ "montage": 3.0,
+ "introStart": 3.0,
+ "introDur": 21.0,
+ "outroStart": 256.938,
+ "total": 268.18,
+ "items": [
+  {
+   "text": "सबसे बड़ी ख़बर इज़राइल से. गादी आइज़नकोट ने राष्ट्रपति हर्ज़ोग को बता दिया है कि उन्होंने नई सरकार बना ली है. क़रीब एक हफ़्ते में संसद में वोटिंग होगी, और इसके साथ ही बिन्यामिन नेतन्याहू की सत्ता से विदाई तय मानी जा रही है.",
+   "headline": "नेतन्याहू की विदाई तय",
+   "ticker": "Eisenkot forms new Israeli government, Netanyahu set to exit",
+   "place": "यरूशलम",
+   "countries": [
+    "Israel"
+   ],
+   "leader": "Gadi_Eisenkot",
+   "leader_name": "गादी आइज़नकोट",
+   "photo": "Knesset",
+   "n": 1,
+   "start": 24.45,
+   "dur": 17.904,
+   "photoFile": "p01.jpg",
+   "leaderFile": "l01.jpg"
+  },
+  {
+   "text": "इज़राइल ने ग़ाज़ा सिटी में हवाई हमला करके हमास की सैन्य शाखा के प्रमुख नाफ़िज़ सबीह को मार दिया. इस हमले में दो बच्चों समेत छह लोगों की मौत हुई.",
+   "headline": "हमास का सैन्य प्रमुख ढेर",
+   "ticker": "Israeli strike kills Hamas military chief in Gaza City",
+   "place": "ग़ाज़ा सिटी",
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Gaza_City",
+   "n": 2,
+   "start": 42.804,
+   "dur": 11.4,
+   "photoFile": "p02.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "अमेरिकी सेना ने माना है कि होर्मुज़ के पास गिरा एफ़ सोलह लड़ाकू विमान ग़लत निशाने की वजह से एक दूसरे अमेरिकी विमान ने ही गिरा दिया था. इसके पायलट को पहले ही बचा लिया गया था.",
+   "headline": "अपने ही विमान ने गिराया F-16",
+   "ticker": "US says F-16 near Hormuz downed by another US aircraft",
+   "place": "होर्मुज़",
+   "countries": [
+    "Iran",
+    "Oman",
+    "United Arab Emirates"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "General_Dynamics_F-16_Fighting_Falcon",
+   "n": 3,
+   "start": 54.654,
+   "dur": 13.728,
+   "photoFile": "p03.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "ईरानी गार्ड्स ने होर्मुज़ में पाँच टैंकरों में धमाके और आग लगने का दावा किया है. ब्रिटेन की समुद्री एजेंसी यूकेएमटीओ ने भी फ़ुजैराह और डिब्बा के पास हमलों की जानकारी दी है.",
+   "headline": "होर्मुज़ में 5 टैंकरों में आग",
+   "ticker": "IRGC claims five tankers hit near Hormuz",
+   "place": "फ़ुजैराह",
+   "countries": [
+    "Iran",
+    "United Arab Emirates",
+    "Oman"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Fujairah",
+   "n": 4,
+   "start": 68.832,
+   "dur": 14.208,
+   "photoFile": "p04.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "क़तर के प्रधानमंत्री ने कहा है कि होर्मुज़ के इन नए हालात को रोकने का एकमात्र रास्ता कूटनीति है.",
+   "headline": "क़तर: कूटनीति ही रास्ता",
+   "ticker": "Qatar PM: diplomacy only way to end Hormuz crisis",
+   "place": "दोहा",
+   "countries": [
+    "Qatar",
+    "Iran"
+   ],
+   "leader": "Mohammed_bin_Abdulrahman_bin_Jassim_Al_Thani",
+   "leader_name": "शेख़ मोहम्मद बिन अब्दुलरहमान",
+   "photo": "Doha",
+   "n": 5,
+   "start": 83.49,
+   "dur": 8.064,
+   "photoFile": "p05.jpg",
+   "leaderFile": "l05.jpg"
+  },
+  {
+   "text": "हूती विद्रोहियों का एक ड्रोन सऊदी राजधानी रियाद के फ़ैसलिया टावर से टकराया, हालाँकि इसमें कोई घायल नहीं हुआ.",
+   "headline": "रियाद के टावर से टकराया ड्रोन",
+   "ticker": "Houthi drone hits Faisaliah Tower in Riyadh",
+   "place": "रियाद",
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Riyadh",
+   "n": 6,
+   "start": 92.004,
+   "dur": 8.544,
+   "photoFile": "p06.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "रूस के हमलों में यूक्रेन में तेरह लोगों की मौत हुई और बासठ घायल हुए. रूस ने एक सौ सत्ताईस ड्रोन दाग़े. ज़ापोरिज़्ज़िया में क्रिसमस ट्री के पास जमा भीड़ पर ड्रोन गिरने से पाँच लोग घायल हो गए.",
+   "headline": "यूक्रेन पर हमले, 13 की मौत",
+   "ticker": "Russian strikes kill 13 across Ukraine",
+   "place": "ज़ापोरिज़्ज़िया",
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Zaporizhzhia",
+   "n": 7,
+   "start": 100.998,
+   "dur": 14.76,
+   "photoFile": "p07.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "यूक्रेन के राष्ट्रपति ज़ेलेंस्की अचानक ब्रिटेन पहुँचे, जहाँ लंदन में क्रीमिया प्लेटफ़ॉर्म का पाँचवाँ संसदीय शिखर सम्मेलन हो रहा है.",
+   "headline": "ज़ेलेंस्की अचानक ब्रिटेन पहुँचे",
+   "ticker": "Zelensky makes surprise visit to UK",
+   "place": "लंदन",
+   "countries": [
+    "United Kingdom",
+    "Ukraine"
+   ],
+   "leader": "Volodymyr_Zelenskyy",
+   "leader_name": "वोलोदिमिर ज़ेलेंस्की",
+   "photo": "Palace_of_Westminster",
+   "n": 8,
+   "start": 116.208,
+   "dur": 9.912,
+   "photoFile": "p08.jpg",
+   "leaderFile": "l08.jpg"
+  },
+  {
+   "text": "यूक्रेनी सेना के कमांडर मिखाइलो द्रापात्यी ने दावा किया है कि अस्सी प्रतिशत जेट ड्रोन गिरा दिए गए, तेरह बैलिस्टिक लॉन्चर नष्ट किए गए और रूस की आधी तेल रिफ़ाइनिंग ठप हो चुकी है.",
+   "headline": "रूस की आधी रिफ़ाइनिंग ठप: यूक्रेन",
+   "ticker": "Ukraine claims half of Russian refining crippled",
+   "place": "कीव",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "leader": "Mykhailo_Drapatyi",
+   "leader_name": "मिखाइलो द्रापात्यी",
+   "photo": "Armed_Forces_of_Ukraine",
+   "n": 9,
+   "start": 126.57,
+   "dur": 13.512,
+   "photoFile": "p09.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "अमेरिकी ख़ुफ़िया एजेंसी सीआईए के प्रमुख जॉन रैटक्लिफ़ ने कहा है कि अगर सर्दियों का हमला नाकाम रहा, तो पुतिन कूटनीति की ओर मुड़ सकते हैं.",
+   "headline": "CIA: कूटनीति की ओर मुड़ सकते हैं पुतिन",
+   "ticker": "CIA chief: Putin may turn to diplomacy",
+   "place": "वॉशिंगटन",
+   "countries": [
+    "United States of America",
+    "Russia"
+   ],
+   "leader": "John_Ratcliffe",
+   "leader_name": "जॉन रैटक्लिफ़",
+   "photo": "Central_Intelligence_Agency",
+   "n": 10,
+   "start": 140.532,
+   "dur": 10.68,
+   "photoFile": "p10.jpg",
+   "leaderFile": "l10.jpg"
+  },
+  {
+   "text": "अंतरराष्ट्रीय परमाणु ऊर्जा एजेंसी के मुताबिक़ ज़ापोरिज़्ज़िया परमाणु बिजली घर में मरम्मत के लिए वहाँ स्थानीय युद्धविराम पर सहमति बनी है.",
+   "headline": "परमाणु प्लांट पर स्थानीय युद्धविराम",
+   "ticker": "Local ceasefire at Zaporizhzhia nuclear plant for repairs",
+   "place": "एनरहोदर",
+   "countries": [
+    "Ukraine"
+   ],
+   "leader": "Rafael_Grossi",
+   "leader_name": "राफ़ाएल ग्रॉसी",
+   "photo": "Zaporizhzhia_Nuclear_Power_Plant",
+   "n": 11,
+   "start": 151.662,
+   "dur": 10.296,
+   "photoFile": "p11.jpg",
+   "leaderFile": "l11.jpg"
+  },
+  {
+   "text": "अमेरिकी न्याय विभाग का एक बोइंग विमान बिना किसी घोषणा के लातविया की राजधानी रीगा से उड़कर कुछ देर के लिए मॉस्को के व्नुकोवो हवाई अड्डे पर उतरा.",
+   "headline": "अमेरिकी विमान मॉस्को में उतरा",
+   "ticker": "US Justice Dept plane lands briefly in Moscow",
+   "place": "मॉस्को",
+   "countries": [
+    "Latvia",
+    "Russia"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Vnukovo_International_Airport",
+   "n": 12,
+   "start": 162.408,
+   "dur": 10.92,
+   "photoFile": "p12.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "यूक्रेन को अंतरराष्ट्रीय मुद्रा कोष से एक दशमलव छह अरब डॉलर की अगली किस्त जल्द मिलने वाली है.",
+   "headline": "यूक्रेन को IMF की नई किस्त",
+   "ticker": "Ukraine nears $1.6 billion IMF tranche",
+   "place": "कीव",
+   "countries": [
+    "Ukraine"
+   ],
+   "leader": "Kristalina_Georgieva",
+   "leader_name": "क्रिस्टालिना जॉर्जीवा",
+   "photo": "International_Monetary_Fund",
+   "n": 13,
+   "start": 173.778,
+   "dur": 7.944,
+   "photoFile": "p13.jpg",
+   "leaderFile": "l13.jpg"
+  },
+  {
+   "text": "अफ़्रीकी देश गाम्बिया में राष्ट्रपति अदामा बैरो ने लगातार तीसरी बार चुनाव जीत लिया है. उन्हें उनतालीस दशमलव तीन प्रतिशत वोट मिले.",
+   "headline": "गाम्बिया: बैरो तीसरी बार जीते",
+   "ticker": "Barrow wins third term in Gambia",
+   "place": "बांजुल",
+   "countries": [
+    "Gambia"
+   ],
+   "leader": "Adama_Barrow",
+   "leader_name": "अदामा बैरो",
+   "photo": "Banjul",
+   "n": 14,
+   "start": 182.172,
+   "dur": 11.136,
+   "photoFile": "p14.jpg",
+   "leaderFile": "l14.jpg"
+  },
+  {
+   "text": "एनवीडिया चिप विवाद में अमेरिकी सांसदों ने वाणिज्य मंत्री हावर्ड लटनिक से सवाल पूछे हैं. सीनेट में इस पर सत्रह दिसंबर को सुनवाई होगी.",
+   "headline": "एनवीडिया विवाद: लटनिक से सवाल",
+   "ticker": "Lawmakers question Lutnick over Nvidia chips",
+   "place": "वॉशिंगटन",
+   "countries": [
+    "United States of America"
+   ],
+   "leader": "Howard_Lutnick",
+   "leader_name": "हावर्ड लटनिक",
+   "photo": "Nvidia",
+   "n": 15,
+   "start": 193.758,
+   "dur": 11.328,
+   "photoFile": "p15.jpg",
+   "leaderFile": "l15.jpg"
+  },
+  {
+   "text": "रिपोर्ट के मुताबिक़ जापान का केंद्रीय बैंक अगले हफ़्ते ब्याज दर बढ़ाकर एक दशमलव पाँच प्रतिशत कर सकता है.",
+   "headline": "जापान बढ़ा सकता है ब्याज दर",
+   "ticker": "Bank of Japan may raise rates to 1.5%",
+   "place": "टोक्यो",
+   "countries": [
+    "Japan"
+   ],
+   "leader": "Kazuo_Ueda",
+   "leader_name": "काज़ुओ उएदा",
+   "photo": "Bank_of_Japan",
+   "n": 16,
+   "start": 205.536,
+   "dur": 8.52,
+   "photoFile": "p16.jpg",
+   "leaderFile": "l16.jpg"
+  },
+  {
+   "text": "न्यूयॉर्क में हज़ारों लोगों ने ब्रुकलिन ब्रिज पर मार्च निकाला. यह मार्च सबवे में पिटाई के बाद मारे गए चीनी शेफ़ जैकी लियांग के लिए था.",
+   "headline": "ब्रुकलिन ब्रिज पर हज़ारों का मार्च",
+   "ticker": "Thousands march on Brooklyn Bridge for Jacky Liang",
+   "place": "न्यूयॉर्क",
+   "countries": [
+    "United States of America"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Brooklyn_Bridge",
+   "n": 17,
+   "start": 214.506,
+   "dur": 10.392,
+   "photoFile": "p17.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "ऑस्ट्रेलिया में बॉन्डी हमले की याद में हुए कार्यक्रम में पंद्रह हज़ार लोग पहुँचे. वहीं ख़ुफ़िया एजेंसी ने ऐसे ही दूसरे हमलों की चेतावनी दी है.",
+   "headline": "बॉन्डी हमले की याद में 15 हज़ार",
+   "ticker": "15,000 attend Bondi attack commemoration",
+   "place": "सिडनी",
+   "countries": [
+    "Australia"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Bondi_Beach",
+   "n": 18,
+   "start": 225.348,
+   "dur": 11.352,
+   "photoFile": "p18.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "दक्षिण कोरिया में सैंतीस इलाक़ों में दिसंबर में एक दिन की सबसे ज़्यादा बारिश का रिकॉर्ड टूट गया.",
+   "headline": "कोरिया में बारिश का रिकॉर्ड",
+   "ticker": "Record December rainfall in 37 South Korean regions",
+   "place": "सियोल",
+   "countries": [
+    "South Korea"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Seoul",
+   "n": 19,
+   "start": 237.15,
+   "dur": 7.152,
+   "photoFile": "p19.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "और आख़िर में जापान से. रक्षा मंत्री शिंजिरो कोइज़ुमी की पत्नी क्रिस्टेल ताकिगावा की कार टोक्यो की एक पार्किंग में उनके अपने बेटे और एक सुरक्षा गार्ड से टकरा गई.",
+   "headline": "रक्षा मंत्री की पत्नी की कार टकराई",
+   "ticker": "Koizumi's wife's car hits son and guard in Tokyo",
+   "place": "टोक्यो",
+   "countries": [
+    "Japan"
+   ],
+   "leader": "Shinjiro_Koizumi",
+   "leader_name": "शिंजिरो कोइज़ुमी",
+   "photo": "Tokyo",
+   "n": 20,
+   "start": 244.752,
+   "dur": 11.736,
+   "photoFile": "p20.jpg",
+   "leaderFile": "l20.jpg"
+  }
+ ]
+}

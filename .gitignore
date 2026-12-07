@@ -1,0 +1,5 @@
+node_modules/
+pipeline/public/tts/
+pipeline/public/img/
+pipeline/public/voice.m4a
+*.mp4
