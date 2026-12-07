@@ -1,0 +1,112 @@
+{
+ "date_en": "07 DEC 2026",
+ "total": 52.69,
+ "lines": [
+  {
+   "text": "इज़राइल में नेतन्याहू का दौर ख़त्म होने वाला है!",
+   "label": "NETANYAHU ERA ABOUT TO END",
+   "photo": "Benjamin_Netanyahu",
+   "leader": null,
+   "leader_name": null,
+   "countries": [
+    "Israel"
+   ],
+   "cta": false,
+   "start": 0.0,
+   "dur": 3.462,
+   "photoFile": "p00.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "पूर्व सेना प्रमुख गादी आइज़नकोट ने राष्ट्रपति हर्ज़ोग को बता दिया है कि उन्होंने नई सरकार बनाने लायक़ समर्थन जुटा लिया है.",
+   "label": "EISENKOT TELLS HERZOG: NEW GOVT READY",
+   "photo": "Gadi_Eisenkot",
+   "leader": "Isaac_Herzog",
+   "leader_name": "Isaac Herzog",
+   "countries": [
+    "Israel"
+   ],
+   "cta": false,
+   "start": 3.612,
+   "dur": 9.502,
+   "photoFile": "p01.jpg",
+   "leaderFile": "l02.jpg"
+  },
+  {
+   "text": "क़रीब एक हफ़्ते में इज़राइली संसद, यानी नेसेट, में वोटिंग होगी.",
+   "label": "KNESSET VOTE IN ABOUT A WEEK",
+   "photo": "Knesset",
+   "leader": null,
+   "leader_name": null,
+   "countries": [
+    "Israel"
+   ],
+   "cta": false,
+   "start": 13.264,
+   "dur": 5.239,
+   "photoFile": "p03.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "अगर वोट पास हुआ, तो बिन्यामिन नेतन्याहू सत्ता से बाहर हो जाएँगे. वो इज़राइल के इतिहास में सबसे लंबे समय तक प्रधानमंत्री रहने वाले नेता हैं.",
+   "label": "ISRAEL'S LONGEST-SERVING PM COULD BE OUT",
+   "photo": "Benjamin_Netanyahu",
+   "leader": "Gadi_Eisenkot",
+   "leader_name": "Gadi Eisenkot",
+   "countries": [
+    "Israel"
+   ],
+   "cta": false,
+   "start": 18.653,
+   "dur": 11.597,
+   "photoFile": "p00.jpg",
+   "leaderFile": "p01.jpg"
+  },
+  {
+   "text": "ये बदलाव ऐसे वक़्त में हो रहा है, जब ग़ाज़ा, लेबनान और ईरान, तीनों मोर्चों पर तनाव चरम पर है.",
+   "label": "TENSION ON 3 FRONTS: GAZA, LEBANON, IRAN",
+   "photo": "Gaza_City",
+   "leader": null,
+   "leader_name": null,
+   "countries": [
+    "Israel",
+    "Palestine",
+    "Lebanon",
+    "Iran"
+   ],
+   "cta": false,
+   "start": 30.4,
+   "dur": 8.013,
+   "photoFile": "p04.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "अब बड़ा सवाल ये है कि नई सरकार की नीति क्या होगी?",
+   "label": "WHAT WILL THE NEW GOVERNMENT DO?",
+   "photo": "Knesset",
+   "leader": "Gadi_Eisenkot",
+   "leader_name": "Gadi Eisenkot",
+   "countries": [
+    "Israel"
+   ],
+   "cta": false,
+   "start": 38.563,
+   "dur": 4.368,
+   "photoFile": "p03.jpg",
+   "leaderFile": "p01.jpg"
+  },
+  {
+   "text": "पूरी बीस बड़ी ख़बरें देखने के लिए हमारे चैनल पर जाएँ. और ऐसी ही बड़ी ख़बरों के लिए बॉर्डर न्यूज़ को फ़ॉलो करें.",
+   "label": "",
+   "photo": "Benjamin_Netanyahu",
+   "leader": null,
+   "leader_name": null,
+   "countries": [],
+   "cta": true,
+   "start": 43.081,
+   "dur": 8.108,
+   "photoFile": "p00.jpg",
+   "leaderFile": null
+  }
+ ]
+}

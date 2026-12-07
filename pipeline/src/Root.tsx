@@ -4,6 +4,8 @@ import '@fontsource/mukta/600.css';
 import '@fontsource/mukta/700.css';
 import '@fontsource/mukta/800.css';
 import {Duniya} from './Duniya';
+import {Short} from './Short';
+import short from './short.json';
 import data from './data.json';
 
 export const FPS = 30;
@@ -17,6 +19,14 @@ export const Root: React.FC = () => (
       fps={FPS}
       width={1920}
       height={1080}
+    />
+    <Composition
+      id="Short"
+      component={Short}
+      durationInFrames={Math.ceil((short as any).total * FPS)}
+      fps={FPS}
+      width={1080}
+      height={1920}
     />
   </>
 );
