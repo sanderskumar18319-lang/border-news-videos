@@ -157,9 +157,11 @@ def split_user_audio(path, lines):
         st = edges[k] + (0.0 if k == 0 else 0.15)
         starts.append((round(MONTAGE + st, 3), round(edges[k + 1] - st, 3)))
     total = MONTAGE + dur + 1.5
-    sh("ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-t", str(MONTAGE), "-i", "anullsrc=r=48000:cl=mono",
-       "-i", clean, "-filter_complex", "[0][1]concat=n=2:v=0:a=1,loudnorm=I=-14:TP=-1.5:LRA=7,apad[a]", "-map", "[a]",
-       "-t", f"{total:.2f}", "-ar", "48000", "-ac", "2", "-c:a", "aac", "-b:a", "192k", os.path.join(PUB, "voice.m4a"))
+    # delay the voice by the silent montage (adelay is safe when MONTAGE is 0)
+    ms = int(MONTAGE * 1000)
+    sh("ffmpeg", "-y", "-loglevel", "error", "-i", clean, "-af",
+       f"adelay={ms}:all=1,loudnorm=I=-14:TP=-1.5:LRA=7,apad", "-t", f"{total:.2f}",
+       "-ar", "48000", "-ac", "2", "-c:a", "aac", "-b:a", "192k", os.path.join(PUB, "voice.m4a"))
     print(f"user audio {dur:.1f}s, {len(pauses)} pauses, line starts:", [s for s, _ in starts])
     return starts, total
 
