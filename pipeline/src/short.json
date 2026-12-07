@@ -1,6 +1,6 @@
 {
  "date_en": "07 DEC 2026",
- "total": 52.69,
+ "total": 34.93,
  "lines": [
   {
    "text": "इज़राइल में नेतन्याहू का दौर ख़त्म होने वाला है!",
@@ -12,8 +12,8 @@
     "Israel"
    ],
    "cta": false,
-   "start": 0.0,
-   "dur": 3.462,
+   "start": 0,
+   "dur": 2.21,
    "photoFile": "p00.jpg",
    "leaderFile": null
   },
@@ -27,8 +27,8 @@
     "Israel"
    ],
    "cta": false,
-   "start": 3.612,
-   "dur": 9.502,
+   "start": 2.21,
+   "dur": 6.5,
    "photoFile": "p01.jpg",
    "leaderFile": "l02.jpg"
   },
@@ -42,8 +42,8 @@
     "Israel"
    ],
    "cta": false,
-   "start": 13.264,
-   "dur": 5.239,
+   "start": 8.71,
+   "dur": 3.45,
    "photoFile": "p03.jpg",
    "leaderFile": null
   },
@@ -57,8 +57,8 @@
     "Israel"
    ],
    "cta": false,
-   "start": 18.653,
-   "dur": 11.597,
+   "start": 12.16,
+   "dur": 7.15,
    "photoFile": "p00.jpg",
    "leaderFile": "p01.jpg"
   },
@@ -75,8 +75,8 @@
     "Iran"
    ],
    "cta": false,
-   "start": 30.4,
-   "dur": 8.013,
+   "start": 19.31,
+   "dur": 5.8,
    "photoFile": "p04.jpg",
    "leaderFile": null
   },
@@ -90,8 +90,8 @@
     "Israel"
    ],
    "cta": false,
-   "start": 38.563,
-   "dur": 4.368,
+   "start": 25.11,
+   "dur": 3.0,
    "photoFile": "p03.jpg",
    "leaderFile": "p01.jpg"
   },
@@ -103,8 +103,8 @@
    "leader_name": null,
    "countries": [],
    "cta": true,
-   "start": 43.081,
-   "dur": 8.108,
+   "start": 28.11,
+   "dur": 5.32,
    "photoFile": "p00.jpg",
    "leaderFile": null
   }

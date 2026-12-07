@@ -36,7 +36,7 @@ DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT/video.mp4
 echo "video: $OUT/video.mp4  duration ${DUR}s  size $(du -h "$OUT/video.mp4" | cut -f1)"
 
 # 5. publish the file on its own short-lived branch (deleted after the YouTube upload)
-BR="video-$DATE"
+BR="video-upload"
 TMP="$(mktemp -d)"
 cd "$TMP"
 git init -q -b "$BR"
