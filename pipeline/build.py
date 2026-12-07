@@ -97,24 +97,15 @@ def wiki_image(title, dest):
             time.sleep(1)
     return None
 
-def main(ep_path):
-    ep = json.load(open(ep_path, encoding="utf-8"))
-    os.makedirs(os.path.join(PUB, "img"), exist_ok=True)
-    os.makedirs(os.path.join(PUB, "tts"), exist_ok=True)
-    for d in (("img",) if os.environ.get("BN_KEEP_TTS") else ("img", "tts")):
-        for f in os.listdir(os.path.join(PUB, d)):
-            os.remove(os.path.join(PUB, d, f))
 
-    lines = [ep["intro"]] + [it["text"] for it in ep["items"]] + [ep["outro"]]
+def tts_track(lines):
     print(f"TTS {len(lines)} lines with {VOICE}")
     async def all_tts():
         for i, t in enumerate(lines):
             await tts_one(t, os.path.join(PUB, "tts", f"{i:02d}.mp3"))
     if not os.environ.get("BN_KEEP_TTS"):
         asyncio.run(all_tts())
-
-    # concat: montage silence + each line + gap, record start times
-    parts, starts, t = [], [], MONTAGE
+    starts, t = [], MONTAGE
     listfile = os.path.join(PUB, "tts", "list.txt")
     sil = os.path.join(PUB, "tts", "gap.wav")
     lead = os.path.join(PUB, "tts", "lead.wav")
@@ -134,6 +125,58 @@ def main(ep_path):
     sh("ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", listfile,
        "-af", "loudnorm=I=-14:TP=-1.5:LRA=7,apad", "-t", f"{total:.2f}", "-ar", "48000", "-ac", "2",
        "-c:a", "aac", "-b:a", "192k", os.path.join(PUB, "voice.m4a"))
+    return starts, total
+
+def split_user_audio(path, lines):
+    """User's own recording (e.g. ElevenLabs): find where each script line starts from the pauses."""
+    import re
+    clean = os.path.join(PUB, "tts", "user.wav")
+    # trim leading/trailing silence, mono 48k
+    sh("ffmpeg", "-y", "-loglevel", "error", "-i", path, "-af",
+       "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
+       "-ar", "48000", "-ac", "1", clean)
+    dur = duration(clean)
+    log = subprocess.run(["ffmpeg", "-i", clean, "-af", "silencedetect=n=-35dB:d=0.28", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    ss = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
+    se = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
+    pauses = [((a + b) / 2, b - a) for a, b in zip(ss, se)]
+    # expected boundaries from character share of each line
+    w = [len(l) for l in lines]
+    tot = sum(w); cum = 0; bounds = []
+    for k in range(1, len(lines)):
+        cum += w[k - 1]
+        exp = dur * cum / tot
+        # nearest pause after the previous boundary, longer pauses preferred
+        prev = bounds[-1] if bounds else 0
+        cands = [(abs(m - exp) - 0.8 * ln, m) for m, ln in pauses if m > prev + 1.0 and abs(m - exp) < max(8, dur * 0.06)]
+        bounds.append(min(cands)[1] if cands else exp)
+    edges = [0.0] + bounds + [dur]
+    starts = []
+    for k in range(len(lines)):
+        st = edges[k] + (0.0 if k == 0 else 0.15)
+        starts.append((round(MONTAGE + st, 3), round(edges[k + 1] - st, 3)))
+    total = MONTAGE + dur + 1.5
+    sh("ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-t", str(MONTAGE), "-i", "anullsrc=r=48000:cl=mono",
+       "-i", clean, "-filter_complex", "[0][1]concat=n=2:v=0:a=1,loudnorm=I=-14:TP=-1.5:LRA=7,apad[a]", "-map", "[a]",
+       "-t", f"{total:.2f}", "-ar", "48000", "-ac", "2", "-c:a", "aac", "-b:a", "192k", os.path.join(PUB, "voice.m4a"))
+    print(f"user audio {dur:.1f}s, {len(pauses)} pauses, line starts:", [s for s, _ in starts])
+    return starts, total
+
+def main(ep_path):
+    ep = json.load(open(ep_path, encoding="utf-8"))
+    os.makedirs(os.path.join(PUB, "img"), exist_ok=True)
+    os.makedirs(os.path.join(PUB, "tts"), exist_ok=True)
+    for d in (("img",) if os.environ.get("BN_KEEP_TTS") else ("img", "tts")):
+        for f in os.listdir(os.path.join(PUB, d)):
+            os.remove(os.path.join(PUB, d, f))
+
+    lines = [ep["intro"]] + [it["text"] for it in ep["items"]] + [ep["outro"]]
+    user_audio = os.environ.get("BN_AUDIO")
+    if user_audio:
+        starts, total = split_user_audio(user_audio, lines)
+    else:
+        starts, total = tts_track(lines)
 
     print("Fetching photos")
     items = []

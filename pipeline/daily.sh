@@ -17,7 +17,9 @@ python3 -c "import edge_tts" 2>/dev/null || pip install --break-system-packages 
 CHROME="$(command -v google-chrome || command -v chromium || true)"
 BROWSER_ARG=""; [ -n "$CHROME" ] && BROWSER_ARG="--browser-executable=$CHROME"
 
-# 2. voice + photos + timeline
+# 2. voice + photos + timeline (user's own recording in inbox/ wins over the free voice)
+AUD="$(ls "$REPO"/inbox/"$DATE".* 2>/dev/null | grep -Ei '\.(mp3|m4a|wav|aac|ogg)$' | head -1 || true)"
+if [ -n "$AUD" ]; then echo "using recording $AUD"; export BN_AUDIO="$AUD"; else echo "no recording in inbox/, using free voice"; fi
 (cd "$P" && python3 build.py "$EP")
 
 # 3. render 1920x1080
