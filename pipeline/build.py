@@ -40,14 +40,15 @@ def duration(path):
     return float(sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path))
 
 async def tts_one(text, out):
-    for attempt in range(4):
+    # free service sometimes rate-limits: retry with growing waits, keep the same voice for the whole video
+    for attempt in range(8):
         try:
             await edge_tts.Communicate(text, VOICE, rate=RATE).save(out)
             if os.path.getsize(out) > 1000:
                 return
-        except Exception as e:  # network hiccup: retry
-            print("tts retry", attempt, e)
-        time.sleep(2 + attempt * 3)
+        except Exception as e:
+            print("tts retry", attempt, type(e).__name__)
+        await asyncio.sleep(10 + attempt * 15)
     raise RuntimeError("TTS failed for: " + text[:40])
 
 def get(url, binary=False):
