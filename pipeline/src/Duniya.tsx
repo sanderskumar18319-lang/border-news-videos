@@ -234,6 +234,10 @@ export const Duniya: React.FC = () => {
     <AbsoluteFill style={{background: C.navy}}>
       <Bg />
       <Audio src={staticFile('voice.m4a')} />
+      {/* original synthesized news sting under the photo montage (pipeline/make_sfx.py) */}
+      {D.montage > 0 && (
+        <Sequence durationInFrames={f(D.montage + 0.9)}><Audio src={staticFile('intro_sfx.wav')} volume={0.8} /></Sequence>
+      )}
       <Sequence durationInFrames={f(D.montage)}><Montage /></Sequence>
       <Sequence from={f(D.montage)} durationInFrames={firstStart - f(D.montage)}><Intro dur={firstStart - f(D.montage)} /></Sequence>
       {items.map((it: any, k: number) => {
