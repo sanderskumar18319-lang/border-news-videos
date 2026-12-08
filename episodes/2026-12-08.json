@@ -1,0 +1,265 @@
+{
+ "date_hi": "8 दिसंबर 2026",
+ "date_en": "08 DEC 2026",
+ "intro": "नमस्कार, आप देख रहे हैं बॉर्डर न्यूज़. आज आठ दिसंबर, दो हज़ार छब्बीस की दुनिया की बीस बड़ी ख़बरें, एक साथ. ईरान ने भेजा युद्धविराम का नया मसौदा, ओमान की खाड़ी में अमेरिका ने एक और टैंकर रोका और यूक्रेन पर रूसी हमलों में सात लोगों की मौत. चलिए शुरू करते हैं.",
+ "outro": "तो ये थीं आज दुनिया की बीस बड़ी ख़बरें. ऐसी ही बड़ी ख़बरों के लिए बॉर्डर न्यूज़ को फ़ॉलो करें. धन्यवाद.",
+ "items": [
+  {
+   "text": "सबसे बड़ी ख़बर ईरान से. ईरान के उप विदेश मंत्री सईद ख़तीबज़ादेह का दावा है कि ईरान ने पाकिस्तान और क़तर के ज़रिये अमेरिका को युद्धविराम का नया मसौदा भेजा है, लेकिन अब तक कोई जवाब नहीं आया. वहीं परमाणु प्रमुख मोहम्मद इस्लामी ने कहा कि मोजतबा ख़ामेनेई ने परमाणु बातचीत की इजाज़त नहीं दी है.",
+   "headline": "ईरान ने भेजा युद्धविराम मसौदा",
+   "ticker": "Iran says new ceasefire draft sent via Pakistan, Qatar",
+   "place": "तेहरान",
+   "countries": [
+    "Iran",
+    "United States of America",
+    "Pakistan",
+    "Qatar"
+   ],
+   "leader": "Saeed_Khatibzadeh",
+   "leader_name": "सईद ख़तीबज़ादेह",
+   "photo": "Tehran"
+  },
+  {
+   "text": "अमेरिकी सेंट्रल कमांड ने ओमान की खाड़ी में ईरान से जुड़े एलपीजी टैंकर फ़ोगास को निष्क्रिय कर दिया. सेंटकॉम के मुताबिक़ नाकेबंदी में अब तक एक सौ छियासठ जहाज़ों को लौटाया गया है और क़रीब पैंतीस अरब डॉलर का ईरानी तेल रोका गया है.",
+   "headline": "ओमान की खाड़ी में टैंकर निष्क्रिय",
+   "ticker": "CENTCOM disables Iran-linked LPG tanker Fogas",
+   "place": "ओमान की खाड़ी",
+   "countries": [
+    "Iran",
+    "United States of America",
+    "Oman"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Gulf_of_Oman"
+  },
+  {
+   "text": "यूक्रेन पर रूसी हमलों में पिछले एक दिन में सात लोगों की मौत हुई और सैंतालीस घायल हुए. इज़ियुम में ग्लाइड बम हमले में पाँच बच्चे घायल हुए. रूस ने एक सौ चौदह ड्रोन दाग़े और पोल्टावा व ख़ारकीव में गैस ठिकानों को निशाना बनाया.",
+   "headline": "रूसी हमलों में सात की मौत",
+   "ticker": "Russian strikes kill 7, injure 47 across Ukraine",
+   "place": "इज़ियुम",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "leader": "Volodymyr_Zelenskyy",
+   "leader_name": "वोलोदिमीर ज़ेलेंस्की",
+   "photo": "Izium"
+  },
+  {
+   "text": "यूक्रेन के अधिकारी किरिलो बुदानोव ने कहा है कि इस हफ़्ते के आख़िर तक रूस के साथ एक हज़ार से ज़्यादा क़ैदियों की अदला-बदली होगी. यह समझौता अबू धाबी में हुई बातचीत में बना है.",
+   "headline": "हज़ार क़ैदियों की अदला-बदली",
+   "ticker": "Budanov: 1,000+ POW swap with Russia by week's end",
+   "place": "अबू धाबी",
+   "countries": [
+    "Ukraine",
+    "Russia",
+    "United Arab Emirates"
+   ],
+   "leader": "Kyrylo_Budanov",
+   "leader_name": "किरिलो बुदानोव",
+   "photo": "Abu_Dhabi"
+  },
+  {
+   "text": "जॉर्डन में हुए 'ह्यूमैनिटी इन वॉर' सम्मेलन में एक सौ तैंतीस देशों ने युद्ध के नियमों पर एक घोषणापत्र अपनाया. इसमें हथियारों पर इंसानी नियंत्रण और एआई की बात भी है. इज़राइल और म्यांमार इसमें शामिल नहीं हुए.",
+   "headline": "युद्ध नियमों पर बड़ा घोषणापत्र",
+   "ticker": "133 states adopt Humanity in War declaration in Jordan",
+   "place": "अम्मान",
+   "countries": [
+    "Jordan"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Amman"
+  },
+  {
+   "text": "मिस्र ने सूडान की पूर्वी सीमा पर बढ़ते तनाव को लेकर चेतावनी दी है. काहिरा में सुरक्षा परिषद के राजदूतों के साथ बैठक हुई, जिसमें अमहारा इलाक़े में सैनिकों के जमावड़े का दावा किया गया.",
+   "headline": "सूडान सीमा पर मिस्र की चेतावनी",
+   "ticker": "Egypt warns of escalation on Sudan's eastern border",
+   "place": "काहिरा",
+   "countries": [
+    "Egypt",
+    "Sudan",
+    "Ethiopia"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Cairo"
+  },
+  {
+   "text": "संयुक्त राष्ट्र ने दो हज़ार सत्ताईस के लिए सैंतीस अरब डॉलर की मानवीय मदद की अपील की है. इससे इकतालीस देशों के चौदह करोड़ अस्सी लाख लोगों की मदद का लक्ष्य है.",
+   "headline": "संयुक्त राष्ट्र की बड़ी अपील",
+   "ticker": "UN launches $37bn humanitarian appeal for 2027",
+   "place": "जिनेवा",
+   "countries": [
+    "Switzerland"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Palace_of_Nations"
+  },
+  {
+   "text": "सऊदी कंपनी अरामको ने जनवरी के लिए एशिया को बेचे जाने वाले तेल के दाम घटा दिए हैं, जो दो हज़ार तीन के बाद सबसे कम हैं. वहीं रूस के उप प्रधानमंत्री अलेक्ज़ेंडर नोवाक ने कहा कि ओपेक प्लस का कोटा दो हज़ार सत्ताईस तक जारी रह सकता है.",
+   "headline": "अरामको ने घटाए तेल दाम",
+   "ticker": "Aramco cuts Asia oil prices to lowest since 2003",
+   "place": "धहरान",
+   "countries": [
+    "Saudi Arabia",
+    "Russia"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Saudi_Aramco"
+  },
+  {
+   "text": "अंतर्राष्ट्रीय आपराधिक अदालत के सदस्य देशों की सभा ने अमेरिका से बातचीत का रास्ता खुला रखा है. सभा ने कोमानेस्कू को अध्यक्ष चुना और छह नए जजों का चुनाव भी हुआ.",
+   "headline": "आईसीसी ने खुला रखा रास्ता",
+   "ticker": "ICC assembly keeps door open to US dialogue",
+   "place": "द हेग",
+   "countries": [
+    "Netherlands",
+    "United States of America"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "International_Criminal_Court"
+  },
+  {
+   "text": "संयुक्त राष्ट्र महासचिव एंटोनियो गुटेरेस ने कहा कि जैविक हथियार संधि की आज जैसी परीक्षा पहले कभी नहीं हुई. उन्होंने एआई और बायोटेक्नोलॉजी से नए ख़तरों की चेतावनी दी.",
+   "headline": "जैविक हथियार संधि पर चेतावनी",
+   "ticker": "Guterres: Biological Weapons Convention tested like never before",
+   "place": "जिनेवा",
+   "countries": [
+    "Switzerland"
+   ],
+   "leader": "António_Guterres",
+   "leader_name": "एंटोनियो गुटेरेस",
+   "photo": "Palace_of_Nations"
+  },
+  {
+   "text": "एक्सियोस के मुताबिक़ व्हाइट हाउस ने वेनेज़ुएला की विपक्षी नेता मारिया कोरीना मचाडो को चेताया है कि वे अमेरिका की मध्यस्थता से हुए तेल सौदों को चुनौती न दें.",
+   "headline": "मचाडो को व्हाइट हाउस की चेतावनी",
+   "ticker": "White House warns Machado over US-brokered oil deals",
+   "place": "काराकास",
+   "countries": [
+    "Venezuela",
+    "United States of America"
+   ],
+   "leader": "María_Corina_Machado",
+   "leader_name": "मारिया कोरीना मचाडो",
+   "photo": "Caracas"
+  },
+  {
+   "text": "पोलैंड ने बाल्टिक सागर के ऊपर रूस के आईएल बीस जासूसी विमान को रोका. पोलिश लड़ाकू विमानों ने उसे अपनी सीमा से दूर रखा.",
+   "headline": "पोलैंड ने रोका रूसी विमान",
+   "ticker": "Poland intercepts Russian Il-20 over Baltic Sea",
+   "place": "बाल्टिक सागर",
+   "countries": [
+    "Poland",
+    "Russia"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Ilyushin_Il-20"
+  },
+  {
+   "text": "ब्लूमबर्ग के मुताबिक़ अमेरिका ने जापान में पैट्रियट मिसाइलों का उत्पादन बढ़ाने की माँग ठुकरा दी है.",
+   "headline": "जापान को पैट्रियट पर ना",
+   "ticker": "US denies Japan Patriot production expansion: Bloomberg",
+   "place": "टोक्यो",
+   "countries": [
+    "Japan",
+    "United States of America"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "MIM-104_Patriot"
+  },
+  {
+   "text": "नाइजीरिया के प्लेटो राज्य में हुए हमलों में मरने वालों की संख्या बढ़कर अट्ठानवे हो गई है. ग्यारह लोग अब भी लापता हैं और मृतकों को सामूहिक रूप से दफ़नाया गया.",
+   "headline": "नाइजीरिया हमलों में अट्ठानवे मौतें",
+   "ticker": "Nigeria Plateau attacks death toll rises to 98",
+   "place": "प्लेटो, नाइजीरिया",
+   "countries": [
+    "Nigeria"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Jos"
+  },
+  {
+   "text": "कांगो में इबोला से लड़ाई में जुटे दो सप्लाई कर्मचारियों की हथियारबंद हमले में मौत हो गई. विश्व स्वास्थ्य संगठन के प्रमुख टेड्रोस ने इसकी जानकारी दी.",
+   "headline": "कांगो में इबोला कर्मी मारे गए",
+   "ticker": "Two Ebola supply workers killed in DR Congo attack",
+   "place": "कांगो",
+   "countries": [
+    "Dem. Rep. Congo"
+   ],
+   "leader": "Tedros_Adhanom_Ghebreyesus",
+   "leader_name": "टेड्रोस अधानोम",
+   "photo": "World_Health_Organization"
+  },
+  {
+   "text": "उत्तरी साइप्रस के संसदीय चुनाव में सीटीपी पार्टी चालीस दशमलव एक आठ प्रतिशत वोट के साथ सबसे आगे रही. यूबीपी को इकतीस दशमलव पाँच आठ प्रतिशत वोट मिले.",
+   "headline": "उत्तरी साइप्रस में सीटीपी आगे",
+   "ticker": "CTP leads Northern Cyprus election with 40.18%",
+   "place": "निकोसिया",
+   "countries": [
+    "N. Cyprus",
+    "Cyprus"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "North_Nicosia"
+  },
+  {
+   "text": "चीन के ज़ुहाई में एयरशो चाइना शुरू हो गया है, जो तेरह दिसंबर तक चलेगा. इसमें जे बीस ए और जे पैंतीस ए लड़ाकू विमानों के साथ ह्यूमनॉइड रोबोट भी दिखाए जा रहे हैं.",
+   "headline": "ज़ुहाई एयरशो में चीनी ताक़त",
+   "ticker": "Airshow China opens in Zhuhai with J-20A, J-35A",
+   "place": "ज़ुहाई",
+   "countries": [
+    "China"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Chengdu_J-20"
+  },
+  {
+   "text": "लापता मलेशियाई विमान एमएच तीन सौ सत्तर की गहरे समुद्र में खोज फिर शुरू हो गई है. अमेरिकी कंपनी ओशन इन्फ़िनिटी हिंद महासागर में यह तलाश कर रही है.",
+   "headline": "एमएच तीन सौ सत्तर की खोज",
+   "ticker": "Deep-sea search for MH370 resumes",
+   "place": "हिंद महासागर",
+   "countries": [
+    "Malaysia",
+    "Australia"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Malaysia_Airlines_Flight_370"
+  },
+  {
+   "text": "मोरक्को के दक्षिण-पश्चिम में एक बस पलट गई, जिसमें दस लोगों की मौत हो गई और पैंतालीस लोग घायल हुए.",
+   "headline": "मोरक्को बस हादसे में दस मौतें",
+   "ticker": "Morocco bus crash kills 10, injures 45",
+   "place": "मोरक्को",
+   "countries": [
+    "Morocco"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Morocco"
+  },
+  {
+   "text": "और आख़िर में ईरान से. ईरान में बाईस दिसंबर से महिलाओं को मोटरसाइकिल चलाने का लाइसेंस मिलना शुरू हो जाएगा.",
+   "headline": "ईरानी महिलाओं को बाइक लाइसेंस",
+   "ticker": "Iran to issue motorcycle licences to women from Dec 22",
+   "place": "तेहरान",
+   "countries": [
+    "Iran"
+   ],
+   "leader": null,
+   "leader_name": null,
+   "photo": "Tehran"
+  }
+ ]
+}
