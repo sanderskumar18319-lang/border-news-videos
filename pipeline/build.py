@@ -136,21 +136,35 @@ def split_user_audio(path, lines):
        "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
        "-ar", "48000", "-ac", "1", clean)
     dur = duration(clean)
-    log = subprocess.run(["ffmpeg", "-i", clean, "-af", "silencedetect=n=-35dB:d=0.28", "-f", "null", "-"],
+    log = subprocess.run(["ffmpeg", "-i", clean, "-af", "silencedetect=n=-35dB:d=0.2", "-f", "null", "-"],
                          capture_output=True, text=True).stderr
     ss = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
     se = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
-    pauses = [((a + b) / 2, b - a) for a, b in zip(ss, se)]
-    # expected boundaries from character share of each line
-    w = [len(l) for l in lines]
-    tot = sum(w); cum = 0; bounds = []
-    for k in range(1, len(lines)):
-        cum += w[k - 1]
-        exp = dur * cum / tot
-        # nearest pause after the previous boundary, longer pauses preferred
-        prev = bounds[-1] if bounds else 0
-        cands = [(abs(m - exp) - 0.8 * ln, m) for m, ln in pauses if m > prev + 1.0 and abs(m - exp) < max(8, dur * 0.06)]
-        bounds.append(min(cands)[1] if cands else exp)
+    pauses = [((a + b) / 2, b - a) for a, b in zip(ss, se) if 0.5 < (a + b) / 2 < dur - 0.5]
+    # choose one pause per line boundary with dynamic programming:
+    # each line's length should match its share of the script, longer pauses preferred
+    n = len(lines); chars = [len(l) for l in lines]; r = dur / sum(chars); exp = [c * r for c in chars]
+    pts = [(0.0, 0.0)] + pauses + [(dur, 0.0)]
+    m = len(pts); INF = 1e18; W = 3.0
+    dp = [[INF] * m for _ in range(n + 1)]; bk = [[0] * m for _ in range(n + 1)]
+    dp[0][0] = 0.0
+    for k in range(1, n + 1):
+        for j in range(1, m):
+            if k == n and j != m - 1:
+                continue
+            best, arg = INF, 0
+            for i in range(j):
+                if dp[k - 1][i] >= INF:
+                    continue
+                seg = pts[j][0] - pts[i][0]; e = exp[k - 1]
+                c = dp[k - 1][i] + (seg - e) ** 2 / e - (W * pts[j][1] if j != m - 1 else 0)
+                if c < best:
+                    best, arg = c, i
+            dp[k][j], bk[k][j] = best, arg
+    j = m - 1; ends = []
+    for k in range(n, 0, -1):
+        ends.append(pts[j][0]); j = bk[k][j]
+    bounds = ends[::-1][:-1]
     edges = [0.0] + bounds + [dur]
     starts = []
     for k in range(len(lines)):
