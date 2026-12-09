@@ -6,6 +6,7 @@
   },
   "dependencies": {
     "@fontsource/mukta": "^5.3.1",
+    "@fontsource/noto-serif-devanagari": "^5.3.1",
     "@remotion/cli": "^4.0.548",
     "d3-geo": "^3.1.2",
     "i18n-iso-countries": "^7.14.0",

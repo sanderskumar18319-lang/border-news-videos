@@ -27,7 +27,7 @@ def main(path):
                 cache[title] = build.wiki_image(title, f"{tag}{len(cache):02d}")
             return cache[title]
         st, d = starts[n]
-        out.append({**l, "start": st, "dur": d, "photoFile": pic(l.get("photo"), "p"), "leaderFile": pic(l.get("leader"), "l")})
+        out.append({**l, "start": st, "dur": d, "photoFile": pic(l.get("photo"), "p"), "leaderFile": build.leader_image(l.get("leader"), f"l{n:02d}")})
         print(n, l.get("photo"), out[-1]["photoFile"], l.get("leader"), out[-1]["leaderFile"])
     json.dump({"date_en": ep["date_en"], "total": round(total, 2), "lines": out},
               open(os.path.join(build.HERE, "src", "short.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

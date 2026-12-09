@@ -5,6 +5,8 @@ import '@fontsource/mukta/700.css';
 import '@fontsource/mukta/800.css';
 import {Duniya} from './Duniya';
 import {Short} from './Short';
+import {History} from './History';
+import history from './history.json';
 import short from './short.json';
 import data from './data.json';
 
@@ -28,5 +30,6 @@ export const Root: React.FC = () => (
       width={1080}
       height={1920}
     />
+    <Composition id="History" component={History} durationInFrames={Math.ceil((history as any).total * FPS)} fps={FPS} width={1920} height={1080} />
   </>
 );

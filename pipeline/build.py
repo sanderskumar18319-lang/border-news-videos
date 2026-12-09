@@ -179,6 +179,21 @@ def split_user_audio(path, lines):
     print(f"user audio {dur:.1f}s, {len(pauses)} pauses, line starts:", [s for s, _ in starts])
     return starts, total
 
+def leader_image(title, dest):
+    """Photos of real people are never downloaded from the web: use only a photo Sandeep put in inbox/leaders/<title>.jpg|png."""
+    if not title:
+        return None
+    base = os.path.join(os.path.dirname(HERE), "inbox", "leaders")
+    for ext in (".jpg", ".jpeg", ".png", ".webp"):
+        src = os.path.join(base, title + ext)
+        if os.path.exists(src):
+            out = dest + ".jpg"
+            sh("ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", "scale='min(1600,iw)':-2", "-q:v", "3", os.path.join(PUB, "img", out))
+            sh("ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(PUB, "img", out),
+               "-vf", "scale=480:-2,boxblur=18:3,eq=brightness=-0.08", "-q:v", "5", os.path.join(PUB, "img", dest + "_b.jpg"))
+            return out
+    return None
+
 def main(ep_path):
     ep = json.load(open(ep_path, encoding="utf-8"))
     os.makedirs(os.path.join(PUB, "img"), exist_ok=True)
@@ -198,7 +213,7 @@ def main(ep_path):
     items = []
     for n, it in enumerate(ep["items"], 1):
         photo = wiki_image(it.get("photo"), f"p{n:02d}")
-        leader = wiki_image(it.get("leader"), f"l{n:02d}") if it.get("leader") else None
+        leader = leader_image(it.get("leader"), f"l{n:02d}")
         st, d = starts[n]
         items.append({**it, "n": n, "start": st, "dur": d, "photoFile": photo, "leaderFile": leader})
         print(n, it.get("photo"), "->", photo, "|", it.get("leader"), "->", leader)
