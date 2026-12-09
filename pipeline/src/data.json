@@ -1,368 +1,347 @@
 {
- "date_hi": "8 दिसंबर 2026",
- "date_en": "08 DEC 2026",
+ "date_hi": "9 दिसंबर 2026",
+ "date_en": "09 DEC 2026",
  "montage": 3.0,
  "introStart": 3.0,
- "introDur": 17.17,
- "outroStart": 238.271,
- "total": 246.92,
+ "introDur": 17.872,
+ "outroStart": 271.128,
+ "total": 279.21,
  "items": [
   {
-   "text": "सबसे बड़ी ख़बर ईरान से. ईरान के उप विदेश मंत्री सईद ख़तीबज़ादेह का दावा है कि ईरान ने पाकिस्तान और क़तर के ज़रिये अमेरिका को युद्धविराम का नया मसौदा भेजा है, लेकिन अब तक कोई जवाब नहीं आया. वहीं परमाणु प्रमुख मोहम्मद इस्लामी ने कहा कि मोजतबा ख़ामेनेई ने परमाणु बातचीत की इजाज़त नहीं दी है.",
-   "headline": "ईरान ने भेजा युद्धविराम मसौदा",
-   "ticker": "Iran says new ceasefire draft sent via Pakistan, Qatar",
-   "place": "तेहरान",
+   "text": "सबसे बड़ी ख़बर होर्मुज़ जलडमरूमध्य से. क़तर का एलएनजी गैस टैंकर उम्म सलाल सोमवार देर रात हमले के बाद आग की चपेट में आ गया. क़तर और खाड़ी सहयोग परिषद ने इस कथित ईरानी हमले की कड़ी निंदा की है.",
+   "headline": "होर्मुज़ में क़तरी टैंकर में आग",
+   "ticker": "Qatari LNG tanker Umm Salal on fire in Hormuz",
+   "place": "होर्मुज़",
    "countries": [
+    "Qatar",
     "Iran",
-    "United States of America",
-    "Pakistan",
-    "Qatar"
+    "Oman"
    ],
-   "leader": "Saeed_Khatibzadeh",
-   "leader_name": "सईद ख़तीबज़ादेह",
-   "photo": "Tehran",
+   "photo": "Strait_of_Hormuz",
    "n": 1,
-   "start": 20.32,
-   "dur": 18.435,
+   "start": 21.022,
+   "dur": 13.434,
    "photoFile": "p01.jpg",
    "leaderFile": null
   },
   {
-   "text": "अमेरिकी सेंट्रल कमांड ने ओमान की खाड़ी में ईरान से जुड़े एलपीजी टैंकर फ़ोगास को निष्क्रिय कर दिया. सेंटकॉम के मुताबिक़ नाकेबंदी में अब तक एक सौ छियासठ जहाज़ों को लौटाया गया है और क़रीब पैंतीस अरब डॉलर का ईरानी तेल रोका गया है.",
-   "headline": "ओमान की खाड़ी में टैंकर निष्क्रिय",
-   "ticker": "CENTCOM disables Iran-linked LPG tanker Fogas",
-   "place": "ओमान की खाड़ी",
+   "text": "अमेरिका ने ईरान के तेल निर्यात नेटवर्क पर नए प्रतिबंधों का ऐलान किया है. वित्त मंत्री स्कॉट बेसेंट का दावा है कि दिसंबर के आख़िर तक ईरान की तेल से होने वाली पूरी कमाई बंद हो जाएगी, सैंतालीस साल में पहली बार.",
+   "headline": "ईरान पर अमेरिका के नए प्रतिबंध",
+   "ticker": "US unveils new sanctions on Iran oil networks",
+   "place": "वॉशिंगटन",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ],
+   "leader": "Scott_Bessent",
+   "leader_name": "स्कॉट बेसेंट",
+   "photo": "Treasury_Building_(Washington,_D.C.)",
+   "n": 2,
+   "start": 34.607,
+   "dur": 12.75,
+   "photoFile": "p02.jpg",
+   "leaderFile": "l02.jpg"
+  },
+  {
+   "text": "संयुक्त राष्ट्र सुरक्षा परिषद में ईरान के परमाणु कार्यक्रम पर बैठक हुई, जिसे ग्यारह के मुक़ाबले दो वोट से मंज़ूरी मिली. चीन और रूस ने इसका विरोध किया. ईरान ने बैठक को पूरी तरह ख़ारिज कर दिया, जबकि यूरोपीय संघ ने आईएईए को पूरी पहुँच देने की माँग की.",
+   "headline": "सुरक्षा परिषद में ईरान पर बैठक",
+   "ticker": "UNSC meets on Iran nuclear file after 11-2 vote",
+   "place": "न्यूयॉर्क",
    "countries": [
     "Iran",
-    "United States of America",
-    "Oman"
+    "China",
+    "Russia"
    ],
-   "leader": null,
-   "leader_name": null,
-   "photo": "Gulf_of_Oman",
-   "n": 2,
-   "start": 38.905,
-   "dur": 13.955,
-   "photoFile": "p02.jpg",
+   "photo": "United_Nations_Security_Council",
+   "n": 3,
+   "start": 47.507,
+   "dur": 16.375,
+   "photoFile": "p03.jpg",
    "leaderFile": null
   },
   {
-   "text": "यूक्रेन पर रूसी हमलों में पिछले एक दिन में सात लोगों की मौत हुई और सैंतालीस घायल हुए. इज़ियुम में ग्लाइड बम हमले में पाँच बच्चे घायल हुए. रूस ने एक सौ चौदह ड्रोन दाग़े और पोल्टावा व ख़ारकीव में गैस ठिकानों को निशाना बनाया.",
-   "headline": "रूसी हमलों में सात की मौत",
-   "ticker": "Russian strikes kill 7, injure 47 across Ukraine",
-   "place": "इज़ियुम",
+   "text": "इसराइल में गादी आइज़नकोट की पार्टी याशार ने कहा है कि आइज़नकोट ईरान के ख़िलाफ़ इसराइल और अमेरिका के नए सैन्य अभियान का समर्थन करेंगे. उनकी नई सरकार पर संसद यानी नेसेट में चौदह दिसंबर तक वोट होना है.",
+   "headline": "आइज़नकोट ईरान अभियान के पक्ष में",
+   "ticker": "Yashar: Eisenkot would back new Israel-US Iran operation",
+   "place": "यरुशलम",
    "countries": [
-    "Ukraine",
-    "Russia"
+    "Israel",
+    "Iran"
    ],
-   "leader": "Volodymyr_Zelenskyy",
-   "leader_name": "वोलोदिमीर ज़ेलेंस्की",
-   "photo": "Izium",
-   "n": 3,
-   "start": 53.01,
-   "dur": 13.306,
-   "photoFile": "p03.jpg",
-   "leaderFile": "l03.jpg"
-  },
-  {
-   "text": "यूक्रेन के अधिकारी किरिलो बुदानोव ने कहा है कि इस हफ़्ते के आख़िर तक रूस के साथ एक हज़ार से ज़्यादा क़ैदियों की अदला-बदली होगी. यह समझौता अबू धाबी में हुई बातचीत में बना है.",
-   "headline": "हज़ार क़ैदियों की अदला-बदली",
-   "ticker": "Budanov: 1,000+ POW swap with Russia by week's end",
-   "place": "अबू धाबी",
-   "countries": [
-    "Ukraine",
-    "Russia",
-    "United Arab Emirates"
-   ],
-   "leader": "Kyrylo_Budanov",
-   "leader_name": "किरिलो बुदानोव",
-   "photo": "Abu_Dhabi",
+   "leader": "Gadi_Eisenkot",
+   "leader_name": "गादी आइज़नकोट",
+   "photo": "Knesset",
    "n": 4,
-   "start": 66.467,
-   "dur": 10.348,
+   "start": 64.032,
+   "dur": 14.296,
    "photoFile": "p04.jpg",
    "leaderFile": "l04.jpg"
   },
   {
-   "text": "जॉर्डन में हुए 'ह्यूमैनिटी इन वॉर' सम्मेलन में एक सौ तैंतीस देशों ने युद्ध के नियमों पर एक घोषणापत्र अपनाया. इसमें हथियारों पर इंसानी नियंत्रण और एआई की बात भी है. इज़राइल और म्यांमार इसमें शामिल नहीं हुए.",
-   "headline": "युद्ध नियमों पर बड़ा घोषणापत्र",
-   "ticker": "133 states adopt Humanity in War declaration in Jordan",
-   "place": "अम्मान",
+   "text": "यूक्रेन के विन्नित्सिया में रूसी हमले में तीन लोगों की मौत हुई और तेरह घायल हुए. रूस ने रात भर में यूक्रेन के ग्यारह इलाक़ों पर हमले किए, जिनमें बिजली घर और सबस्टेशन निशाने पर रहे.",
+   "headline": "विन्नित्सिया हमले में तीन की मौत",
+   "ticker": "Russian strike on Vinnytsia kills 3, injures 13",
+   "place": "विन्नित्सिया",
    "countries": [
-    "Jordan"
+    "Ukraine",
+    "Russia"
    ],
-   "leader": null,
-   "leader_name": null,
-   "photo": "Amman",
+   "photo": "Vinnytsia",
    "n": 5,
-   "start": 76.965,
-   "dur": 12.421,
+   "start": 78.478,
+   "dur": 12.329,
    "photoFile": "p05.jpg",
    "leaderFile": null
   },
   {
-   "text": "मिस्र ने सूडान की पूर्वी सीमा पर बढ़ते तनाव को लेकर चेतावनी दी है. काहिरा में सुरक्षा परिषद के राजदूतों के साथ बैठक हुई, जिसमें अमहारा इलाक़े में सैनिकों के जमावड़े का दावा किया गया.",
-   "headline": "सूडान सीमा पर मिस्र की चेतावनी",
-   "ticker": "Egypt warns of escalation on Sudan's eastern border",
-   "place": "काहिरा",
+   "text": "राष्ट्रपति ज़ेलेंस्की फ़िनलैंड पहुँचे, जहाँ राष्ट्रपति अलेक्ज़ेंडर स्टब के साथ यूक्रेन में बम शेल्टर बनाने के लिए फ़ंड जुटाने का सम्मेलन हुआ. उधर ट्रंप ने कहा कि ज़ेलेंस्की को जी बीस का न्योता तभी मिलेगा जब वे युद्ध ख़त्म करेंगे.",
+   "headline": "फ़िनलैंड पहुँचे ज़ेलेंस्की",
+   "ticker": "Zelenskyy in Finland for shelter-funding summit",
+   "place": "हेलसिंकी",
    "countries": [
-    "Egypt",
-    "Sudan",
-    "Ethiopia"
+    "Finland",
+    "Ukraine"
    ],
-   "leader": null,
-   "leader_name": null,
-   "photo": "Cairo",
+   "leader": "Volodymyr_Zelenskyy",
+   "leader_name": "वोलोदिमीर ज़ेलेंस्की",
+   "photo": "Helsinki",
    "n": 6,
-   "start": 89.536,
-   "dur": 11.583,
+   "start": 90.957,
+   "dur": 14.445,
    "photoFile": "p06.jpg",
-   "leaderFile": null
+   "leaderFile": "l06.jpg"
   },
   {
-   "text": "संयुक्त राष्ट्र ने दो हज़ार सत्ताईस के लिए सैंतीस अरब डॉलर की मानवीय मदद की अपील की है. इससे इकतालीस देशों के चौदह करोड़ अस्सी लाख लोगों की मदद का लक्ष्य है.",
-   "headline": "संयुक्त राष्ट्र की बड़ी अपील",
-   "ticker": "UN launches $37bn humanitarian appeal for 2027",
-   "place": "जिनेवा",
+   "text": "अमेरिका में शुक्रवार को सरकारी फ़ंडिंग की समय-सीमा ख़त्म हो रही है. राष्ट्रपति ट्रंप ने चेतावनी दी है कि शटडाउन हुआ तो यूरोप, एशिया और अफ़्रीका से अमेरिकी सैनिक हटाने पड़ सकते हैं. रक्षा मंत्री हेगसेथ के एक मसौदा मेमो में यूक्रेन की मदद रोकने की बात भी है.",
+   "headline": "शटडाउन पर ट्रंप की चेतावनी",
+   "ticker": "Trump links shutdown to troop pullback from Europe, Asia",
+   "place": "वॉशिंगटन",
    "countries": [
-    "Switzerland"
-   ],
-   "leader": null,
-   "leader_name": null,
-   "photo": "Palace_of_Nations",
-   "n": 7,
-   "start": 101.269,
-   "dur": 10.462,
-   "photoFile": "p07.jpg",
-   "leaderFile": null
-  },
-  {
-   "text": "सऊदी कंपनी अरामको ने जनवरी के लिए एशिया को बेचे जाने वाले तेल के दाम घटा दिए हैं, जो दो हज़ार तीन के बाद सबसे कम हैं. वहीं रूस के उप प्रधानमंत्री अलेक्ज़ेंडर नोवाक ने कहा कि ओपेक प्लस का कोटा दो हज़ार सत्ताईस तक जारी रह सकता है.",
-   "headline": "अरामको ने घटाए तेल दाम",
-   "ticker": "Aramco cuts Asia oil prices to lowest since 2003",
-   "place": "धहरान",
-   "countries": [
-    "Saudi Arabia",
-    "Russia"
-   ],
-   "leader": null,
-   "leader_name": null,
-   "photo": "Saudi_Aramco",
-   "n": 8,
-   "start": 111.881,
-   "dur": 14.909,
-   "photoFile": "p08.jpg",
-   "leaderFile": null
-  },
-  {
-   "text": "अंतर्राष्ट्रीय आपराधिक अदालत के सदस्य देशों की सभा ने अमेरिका से बातचीत का रास्ता खुला रखा है. सभा ने कोमानेस्कू को अध्यक्ष चुना और छह नए जजों का चुनाव भी हुआ.",
-   "headline": "आईसीसी ने खुला रखा रास्ता",
-   "ticker": "ICC assembly keeps door open to US dialogue",
-   "place": "द हेग",
-   "countries": [
-    "Netherlands",
     "United States of America"
    ],
-   "leader": null,
-   "leader_name": null,
-   "photo": "International_Criminal_Court",
+   "leader": "Donald_Trump",
+   "leader_name": "डोनाल्ड ट्रंप",
+   "photo": "United_States_Capitol",
+   "n": 7,
+   "start": 105.552,
+   "dur": 15.021,
+   "photoFile": "p07.jpg",
+   "leaderFile": "l07.jpg"
+  },
+  {
+   "text": "जर्मनी के सैक्सनी-अनहाल्ट राज्य में धुर-दक्षिणपंथी पार्टी एएफ़डी के उलरिख़ ज़ीगमुंड मुख्यमंत्री चुने गए. दूसरे दौर में उन्हें तिरासी में से चवालीस वोट मिले. चांसलर फ़्रीडरिख़ मर्त्ज़ ने इसे बड़ा मोड़ बताया है.",
+   "headline": "जर्मन राज्य में एएफ़डी को कमान",
+   "ticker": "AfD's Siegmund elected Saxony-Anhalt premier",
+   "place": "मैगडेबर्ग",
+   "countries": [
+    "Germany"
+   ],
+   "leader": "Friedrich_Merz",
+   "leader_name": "फ़्रीडरिख़ मर्त्ज़",
+   "photo": "Magdeburg",
+   "n": 8,
+   "start": 120.723,
+   "dur": 11.904,
+   "photoFile": "p08.jpg",
+   "leaderFile": "l08.jpg"
+  },
+  {
+   "text": "पाकिस्तान ने अफ़ग़ानिस्तान के निमरोज़ प्रांत में हवाई हमले किए. अफ़ग़ान अधिकारियों के मुताबिक़ तीन सुरक्षाकर्मी मारे गए. पाकिस्तान का दावा है कि रेको डिक खदान हमले से जुड़े तीन दर्जन से ज़्यादा आतंकी मारे गए हैं.",
+   "headline": "अफ़ग़ानिस्तान में पाकिस्तानी हवाई हमले",
+   "ticker": "Pakistan airstrikes in Afghanistan's Nimroz",
+   "place": "निमरोज़",
+   "countries": [
+    "Pakistan",
+    "Afghanistan"
+   ],
+   "photo": "Zaranj",
    "n": 9,
-   "start": 126.94,
-   "dur": 11.157,
+   "start": 132.777,
+   "dur": 11.677,
    "photoFile": "p09.jpg",
    "leaderFile": null
   },
   {
-   "text": "संयुक्त राष्ट्र महासचिव एंटोनियो गुटेरेस ने कहा कि जैविक हथियार संधि की आज जैसी परीक्षा पहले कभी नहीं हुई. उन्होंने एआई और बायोटेक्नोलॉजी से नए ख़तरों की चेतावनी दी.",
-   "headline": "जैविक हथियार संधि पर चेतावनी",
-   "ticker": "Guterres: Biological Weapons Convention tested like never before",
-   "place": "जिनेवा",
+   "text": "प्रधानमंत्री नरेंद्र मोदी दस से सत्रह दिसंबर तक चेक गणराज्य, कनाडा, अमेरिका और बेल्जियम की यात्रा पर जाएँगे. विदेश मंत्रालय ने इसकी जानकारी दी है.",
+   "headline": "मोदी चार देशों की यात्रा पर",
+   "ticker": "Modi to visit Czechia, Canada, US, Belgium Dec 10-17",
+   "place": "नई दिल्ली",
    "countries": [
-    "Switzerland"
+    "India",
+    "Czechia",
+    "Canada",
+    "United States of America",
+    "Belgium"
    ],
-   "leader": "António_Guterres",
-   "leader_name": "एंटोनियो गुटेरेस",
-   "photo": "Palace_of_Nations",
+   "leader": "Narendra_Modi",
+   "leader_name": "नरेंद्र मोदी",
+   "photo": "Prague",
    "n": 10,
-   "start": 138.248,
-   "dur": 10.856,
+   "start": 144.604,
+   "dur": 10.696,
    "photoFile": "p10.jpg",
    "leaderFile": "l10.jpg"
   },
   {
-   "text": "एक्सियोस के मुताबिक़ व्हाइट हाउस ने वेनेज़ुएला की विपक्षी नेता मारिया कोरीना मचाडो को चेताया है कि वे अमेरिका की मध्यस्थता से हुए तेल सौदों को चुनौती न दें.",
-   "headline": "मचाडो को व्हाइट हाउस की चेतावनी",
-   "ticker": "White House warns Machado over US-brokered oil deals",
-   "place": "काराकास",
+   "text": "बीजिंग में चीन के विदेश मंत्री वांग यी और रूस की सुरक्षा परिषद के सचिव सर्गेई शोइगु की मुलाक़ात हुई. दोनों देशों ने रणनीतिक तालमेल और सुरक्षा सहयोग और गहरा करने पर सहमति जताई.",
+   "headline": "चीन-रूस सुरक्षा सहयोग बढ़ेगा",
+   "ticker": "Wang Yi, Shoigu agree deeper China-Russia coordination",
+   "place": "बीजिंग",
    "countries": [
-    "Venezuela",
-    "United States of America"
+    "China",
+    "Russia"
    ],
-   "leader": "María_Corina_Machado",
-   "leader_name": "मारिया कोरीना मचाडो",
-   "photo": "Caracas",
+   "leader": "Wang_Yi",
+   "leader_name": "वांग यी",
+   "photo": "Zhongnanhai",
    "n": 11,
-   "start": 149.254,
-   "dur": 9.965,
+   "start": 155.45,
+   "dur": 12.684,
    "photoFile": "p11.jpg",
    "leaderFile": "l11.jpg"
   },
   {
-   "text": "पोलैंड ने बाल्टिक सागर के ऊपर रूस के आईएल बीस जासूसी विमान को रोका.",
-   "headline": "पोलैंड ने रोका रूसी विमान",
-   "ticker": "Poland intercepts Russian Il-20 over Baltic Sea",
-   "place": "बाल्टिक सागर",
+   "text": "वॉल स्ट्रीट जर्नल के मुताबिक़ चीन का निर्यात नवंबर में पिछले साल के मुक़ाबले तीस प्रतिशत से ज़्यादा बढ़ गया. यह चीन की अर्थव्यवस्था के लिए बड़ी राहत मानी जा रही है.",
+   "headline": "चीन का निर्यात तीस फ़ीसदी उछला",
+   "ticker": "China's November exports jump over 30%",
+   "place": "शंघाई",
    "countries": [
-    "Poland",
-    "Russia"
+    "China"
    ],
-   "leader": null,
-   "leader_name": null,
-   "photo": "Ilyushin_Il-20",
+   "photo": "Port_of_Shanghai",
    "n": 12,
-   "start": 159.369,
-   "dur": 5.156,
+   "start": 168.285,
+   "dur": 9.669,
    "photoFile": "p12.jpg",
    "leaderFile": null
   },
   {
-   "text": "ब्लूमबर्ग के मुताबिक़ अमेरिका ने जापान में पैट्रियट मिसाइलों का उत्पादन बढ़ाने की माँग ठुकरा दी है.",
-   "headline": "जापान को पैट्रियट पर ना",
-   "ticker": "US denies Japan Patriot production expansion: Bloomberg",
-   "place": "टोक्यो",
+   "text": "रॉयटर्स के मुताबिक़ चीनी इंजीनियरों ने ईरान की एक विमान इंजन फ़ैक्ट्री में ढलाई की आधुनिक मशीनें लगाई हैं. यह फ़ैक्ट्री एक ऐसी कंपनी चलाती है जिस पर अमेरिका ने प्रतिबंध लगा रखे हैं.",
+   "headline": "ईरानी इंजन फ़ैक्ट्री में चीनी मशीनें",
+   "ticker": "Reuters: Chinese engineers equip Iranian aero-engine plant",
+   "place": "तेहरान",
    "countries": [
-    "Japan",
-    "United States of America"
+    "Iran",
+    "China"
    ],
-   "leader": null,
-   "leader_name": null,
-   "photo": "MIM-104_Patriot",
+   "photo": "Jet_engine",
    "n": 13,
-   "start": 164.675,
-   "dur": 5.954,
+   "start": 178.104,
+   "dur": 10.509,
    "photoFile": "p13.jpg",
    "leaderFile": null
   },
   {
-   "text": "नाइजीरिया के प्लेटो राज्य में हुए हमलों में मरने वालों की संख्या बढ़कर अट्ठानवे हो गई है. ग्यारह लोग अब भी लापता हैं और मृतकों को सामूहिक रूप से दफ़नाया गया.",
-   "headline": "नाइजीरिया हमलों में अट्ठानवे मौतें",
-   "ticker": "Nigeria Plateau attacks death toll rises to 98",
-   "place": "प्लेटो, नाइजीरिया",
+   "text": "अमेरिकी नौसेना ने संसद को बताया कि इस साल नौ विमानवाहक बेड़ों के चौदह नौसैनिकों ने आत्महत्या की और एक सौ चौबीस ने कोशिश की. मध्य पूर्व में तैनात बेड़ों में आठ मौतें हुईं.",
+   "headline": "नौसेना में आत्महत्या के आँकड़े",
+   "ticker": "US Navy: 14 suicides across 9 carrier groups this year",
+   "place": "वॉशिंगटन",
    "countries": [
-    "Nigeria"
+    "United States of America"
    ],
-   "leader": null,
-   "leader_name": null,
-   "photo": "Jos",
+   "photo": "USS_Theodore_Roosevelt_(CVN-71)",
    "n": 14,
-   "start": 170.78,
-   "dur": 9.542,
+   "start": 188.763,
+   "dur": 12.024,
    "photoFile": "p14.jpg",
    "leaderFile": null
   },
   {
-   "text": "कांगो में इबोला से लड़ाई में जुटे दो सप्लाई कर्मचारियों की हथियारबंद हमले में मौत हो गई. विश्व स्वास्थ्य संगठन के प्रमुख टेड्रोस ने इसकी जानकारी दी.",
-   "headline": "कांगो में इबोला कर्मी मारे गए",
-   "ticker": "Two Ebola supply workers killed in DR Congo attack",
-   "place": "कांगो",
+   "text": "ग़ज़ा में तूफ़ानी बारिश से एक लाख से ज़्यादा टेंट डूब गए या टूट गए, जिससे दो लाख बीस हज़ार से ज़्यादा लोग प्रभावित हैं. ठंड से पाँच दिन के एक बच्चे की मौत की ख़बर है.",
+   "headline": "ग़ज़ा में एक लाख टेंट तबाह",
+   "ticker": "Gaza storms damage over 100,000 tents",
+   "place": "ग़ज़ा",
    "countries": [
-    "Dem. Rep. Congo"
+    "Palestine",
+    "Israel"
    ],
-   "leader": "Tedros_Adhanom_Ghebreyesus",
-   "leader_name": "टेड्रोस अधानोम",
-   "photo": "World_Health_Organization",
+   "photo": "Gaza_City",
    "n": 15,
-   "start": 180.472,
-   "dur": 9.015,
+   "start": 200.937,
+   "dur": 11.292,
    "photoFile": "p15.jpg",
-   "leaderFile": "l15.jpg"
-  },
-  {
-   "text": "उत्तरी साइप्रस के संसदीय चुनाव में सीटीपी पार्टी चालीस दशमलव एक आठ प्रतिशत वोट के साथ सबसे आगे रही. यूबीपी को इकतीस दशमलव पाँच आठ प्रतिशत वोट मिले.",
-   "headline": "उत्तरी साइप्रस में सीटीपी आगे",
-   "ticker": "CTP leads Northern Cyprus election with 40.18%",
-   "place": "निकोसिया",
-   "countries": [
-    "N. Cyprus",
-    "Cyprus"
-   ],
-   "leader": null,
-   "leader_name": null,
-   "photo": "North_Nicosia",
-   "n": 16,
-   "start": 189.637,
-   "dur": 11.612,
-   "photoFile": "p16.jpg",
    "leaderFile": null
   },
   {
-   "text": "चीन के ज़ुहाई में एयरशो चाइना शुरू हो गया है, जो तेरह दिसंबर तक चलेगा. इसमें जे बीस ए और जे पैंतीस ए लड़ाकू विमानों के साथ ह्यूमनॉइड रोबोट भी दिखाए जा रहे हैं.",
-   "headline": "ज़ुहाई एयरशो में चीनी ताक़त",
-   "ticker": "Airshow China opens in Zhuhai with J-20A, J-35A",
-   "place": "ज़ुहाई",
+   "text": "फ़्रांस के राष्ट्रपति इमैनुएल मैक्रों ने आठ नए परमाणु रिएक्टर बनाने की योजना की पुष्टि की है. इसके साथ फ़्रांस में प्रस्तावित नए रिएक्टरों की संख्या चौदह हो जाएगी.",
+   "headline": "फ़्रांस बनाएगा आठ नए रिएक्टर",
+   "ticker": "Macron confirms eight new nuclear reactors",
+   "place": "पेरिस",
    "countries": [
-    "China"
+    "France"
    ],
-   "leader": null,
-   "leader_name": null,
-   "photo": "Chengdu_J-20",
+   "leader": "Emmanuel_Macron",
+   "leader_name": "इमैनुएल मैक्रों",
+   "photo": "Flamanville_Nuclear_Power_Plant",
+   "n": 16,
+   "start": 212.379,
+   "dur": 10.489,
+   "photoFile": "p16.jpg",
+   "leaderFile": "l16.jpg"
+  },
+  {
+   "text": "ब्रिटेन में मई दो हज़ार सत्ताईस से सोलह साल से कम उम्र के बच्चे इंस्टाग्राम, स्नैपचैट और टिकटॉक पर अकाउंट नहीं रख पाएँगे. सरकार ने इसका ऐलान किया है.",
+   "headline": "ब्रिटेन: बच्चों पर सोशल मीडिया बैन",
+   "ticker": "UK social media ban for under-16s from May 2027",
+   "place": "लंदन",
+   "countries": [
+    "United Kingdom"
+   ],
+   "photo": "Palace_of_Westminster",
    "n": 17,
-   "start": 201.399,
-   "dur": 11.615,
+   "start": 223.018,
+   "dur": 9.547,
    "photoFile": "p17.jpg",
    "leaderFile": null
   },
   {
-   "text": "लापता मलेशियाई विमान एमएच तीन सौ सत्तर की गहरे समुद्र में खोज फिर शुरू हो गई है. कंपनी ओशन इन्फ़िनिटी हिंद महासागर में यह तलाश कर रही है.",
-   "headline": "एमएच तीन सौ सत्तर की खोज",
-   "ticker": "Deep-sea search for MH370 resumes",
-   "place": "हिंद महासागर",
+   "text": "कीनिया की एक अदालत ने अमेरिका के साथ हुए एक दशमलव छह अरब डॉलर के स्वास्थ्य सहयोग समझौते को संविधान के ख़िलाफ़ बताकर रद्द कर दिया. इसके साथ डेटा साझा करने का एक समझौता भी रद्द हो गया.",
+   "headline": "कीनिया में अमेरिकी समझौता रद्द",
+   "ticker": "Kenyan court voids $1.6bn US health deal",
+   "place": "नैरोबी",
    "countries": [
-    "Malaysia",
-    "Australia"
+    "Kenya",
+    "United States of America"
    ],
-   "leader": null,
-   "leader_name": null,
-   "photo": "Malaysia_Airlines_Flight_370",
+   "photo": "Nairobi",
    "n": 18,
-   "start": 213.164,
-   "dur": 10.114,
+   "start": 232.715,
+   "dur": 12.389,
    "photoFile": "p18.jpg",
    "leaderFile": null
   },
   {
-   "text": "मोरक्को के दक्षिण-पश्चिम में एक बस पलट गई, जिसमें दस लोगों की मौत हो गई और पैंतालीस लोग घायल हुए.",
-   "headline": "मोरक्को बस हादसे में दस मौतें",
-   "ticker": "Morocco bus crash kills 10, injures 45",
-   "place": "मोरक्को",
+   "text": "बोलीविया के सांता क्रूज़ में क़रीब बत्तीस हथियारबंद नक़ाबपोश एक निजी अस्पताल में घुस गए और ब्राज़ील के ड्रग माफ़िया सरगना जूनियर अल्मेडा को छुड़ा ले गए. ब्राज़ील में वह कम से कम चालीस हत्याओं के मामले में वांछित है.",
+   "headline": "अस्पताल से माफ़िया सरगना छुड़ाया",
+   "ticker": "Gunmen free Brazilian crime boss from Bolivian clinic",
+   "place": "सांता क्रूज़",
    "countries": [
-    "Morocco"
+    "Bolivia",
+    "Brazil"
    ],
-   "leader": null,
-   "leader_name": null,
-   "photo": "Morocco",
+   "photo": "Santa_Cruz_de_la_Sierra",
    "n": 19,
-   "start": 223.429,
-   "dur": 6.887,
+   "start": 245.255,
+   "dur": 13.623,
    "photoFile": "p19.jpg",
    "leaderFile": null
   },
   {
-   "text": "और आख़िर में ईरान से. ईरान में बाईस दिसंबर से महिलाओं को मोटरसाइकिल चलाने का लाइसेंस मिलना शुरू हो जाएगा.",
-   "headline": "ईरानी महिलाओं को बाइक लाइसेंस",
-   "ticker": "Iran to issue motorcycle licences to women from Dec 22",
-   "place": "तेहरान",
+   "text": "और आख़िर में कारोबार की दुनिया से. टेस्ला और स्पेसएक्स के विलय की बातचीत टूट गई. वॉल स्ट्रीट जर्नल के मुताबिक़ इस हफ़्ते टेस्ला की बाज़ार क़ीमत क़रीब दो सौ तेईस अरब डॉलर घट गई.",
+   "headline": "टेस्ला-स्पेसएक्स विलय टूटा",
+   "ticker": "Tesla-SpaceX merger talks collapse",
+   "place": "ऑस्टिन",
    "countries": [
-    "Iran"
+    "United States of America"
    ],
-   "leader": null,
-   "leader_name": null,
-   "photo": "Tehran",
+   "leader": "Elon_Musk",
+   "leader_name": "एलन मस्क",
+   "photo": "Gigafactory_Texas",
    "n": 20,
-   "start": 230.465,
-   "dur": 7.656,
+   "start": 259.027,
+   "dur": 11.951,
    "photoFile": "p20.jpg",
-   "leaderFile": null
+   "leaderFile": "l20.jpg"
   }
  ]
 }
