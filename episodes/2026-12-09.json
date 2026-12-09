@@ -1,0 +1,244 @@
+{
+ "date_hi": "9 दिसंबर 2026",
+ "date_en": "09 DEC 2026",
+ "intro": "नमस्कार, आप देख रहे हैं बॉर्डर न्यूज़. आज नौ दिसंबर, दो हज़ार छब्बीस की दुनिया की बीस बड़ी ख़बरें, एक साथ. होर्मुज़ में क़तर के गैस टैंकर में आग, अमेरिका ने ईरान पर लगाए नए प्रतिबंध और जर्मनी के एक राज्य की कमान पहली बार एएफ़डी के हाथ. चलिए शुरू करते हैं.",
+ "outro": "तो ये थीं आज दुनिया की बीस बड़ी ख़बरें. ऐसी ही बड़ी ख़बरों के लिए बॉर्डर न्यूज़ को फ़ॉलो करें. धन्यवाद.",
+ "items": [
+  {
+   "text": "सबसे बड़ी ख़बर होर्मुज़ जलडमरूमध्य से. क़तर का एलएनजी गैस टैंकर उम्म सलाल सोमवार देर रात हमले के बाद आग की चपेट में आ गया. क़तर और खाड़ी सहयोग परिषद ने इस कथित ईरानी हमले की कड़ी निंदा की है.",
+   "headline": "होर्मुज़ में क़तरी टैंकर में आग",
+   "ticker": "Qatari LNG tanker Umm Salal on fire in Hormuz",
+   "place": "होर्मुज़",
+   "countries": [
+    "Qatar",
+    "Iran",
+    "Oman"
+   ],
+   "photo": "Strait_of_Hormuz"
+  },
+  {
+   "text": "अमेरिका ने ईरान के तेल निर्यात नेटवर्क पर नए प्रतिबंधों का ऐलान किया है. वित्त मंत्री स्कॉट बेसेंट का दावा है कि दिसंबर के आख़िर तक ईरान की तेल से होने वाली पूरी कमाई बंद हो जाएगी, सैंतालीस साल में पहली बार.",
+   "headline": "ईरान पर अमेरिका के नए प्रतिबंध",
+   "ticker": "US unveils new sanctions on Iran oil networks",
+   "place": "वॉशिंगटन",
+   "countries": [
+    "United States of America",
+    "Iran"
+   ],
+   "leader": "Scott_Bessent",
+   "leader_name": "स्कॉट बेसेंट",
+   "photo": "Treasury_Building_(Washington,_D.C.)"
+  },
+  {
+   "text": "संयुक्त राष्ट्र सुरक्षा परिषद में ईरान के परमाणु कार्यक्रम पर बैठक हुई, जिसे ग्यारह के मुक़ाबले दो वोट से मंज़ूरी मिली. चीन और रूस ने इसका विरोध किया. ईरान ने बैठक को पूरी तरह ख़ारिज कर दिया, जबकि यूरोपीय संघ ने आईएईए को पूरी पहुँच देने की माँग की.",
+   "headline": "सुरक्षा परिषद में ईरान पर बैठक",
+   "ticker": "UNSC meets on Iran nuclear file after 11-2 vote",
+   "place": "न्यूयॉर्क",
+   "countries": [
+    "Iran",
+    "China",
+    "Russia"
+   ],
+   "photo": "United_Nations_Security_Council"
+  },
+  {
+   "text": "इसराइल में गादी आइज़नकोट की पार्टी याशार ने कहा है कि आइज़नकोट ईरान के ख़िलाफ़ इसराइल और अमेरिका के नए सैन्य अभियान का समर्थन करेंगे. उनकी नई सरकार पर संसद यानी नेसेट में चौदह दिसंबर तक वोट होना है.",
+   "headline": "आइज़नकोट ईरान अभियान के पक्ष में",
+   "ticker": "Yashar: Eisenkot would back new Israel-US Iran operation",
+   "place": "यरुशलम",
+   "countries": [
+    "Israel",
+    "Iran"
+   ],
+   "leader": "Gadi_Eisenkot",
+   "leader_name": "गादी आइज़नकोट",
+   "photo": "Knesset"
+  },
+  {
+   "text": "यूक्रेन के विन्नित्सिया में रूसी हमले में तीन लोगों की मौत हुई और तेरह घायल हुए. रूस ने रात भर में यूक्रेन के ग्यारह इलाक़ों पर हमले किए, जिनमें बिजली घर और सबस्टेशन निशाने पर रहे.",
+   "headline": "विन्नित्सिया हमले में तीन की मौत",
+   "ticker": "Russian strike on Vinnytsia kills 3, injures 13",
+   "place": "विन्नित्सिया",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "photo": "Vinnytsia"
+  },
+  {
+   "text": "राष्ट्रपति ज़ेलेंस्की फ़िनलैंड पहुँचे, जहाँ राष्ट्रपति अलेक्ज़ेंडर स्टब के साथ यूक्रेन में बम शेल्टर बनाने के लिए फ़ंड जुटाने का सम्मेलन हुआ. उधर ट्रंप ने कहा कि ज़ेलेंस्की को जी बीस का न्योता तभी मिलेगा जब वे युद्ध ख़त्म करेंगे.",
+   "headline": "फ़िनलैंड पहुँचे ज़ेलेंस्की",
+   "ticker": "Zelenskyy in Finland for shelter-funding summit",
+   "place": "हेलसिंकी",
+   "countries": [
+    "Finland",
+    "Ukraine"
+   ],
+   "leader": "Volodymyr_Zelenskyy",
+   "leader_name": "वोलोदिमीर ज़ेलेंस्की",
+   "photo": "Helsinki"
+  },
+  {
+   "text": "अमेरिका में शुक्रवार को सरकारी फ़ंडिंग की समय-सीमा ख़त्म हो रही है. राष्ट्रपति ट्रंप ने चेतावनी दी है कि शटडाउन हुआ तो यूरोप, एशिया और अफ़्रीका से अमेरिकी सैनिक हटाने पड़ सकते हैं. रक्षा मंत्री हेगसेथ के एक मसौदा मेमो में यूक्रेन की मदद रोकने की बात भी है.",
+   "headline": "शटडाउन पर ट्रंप की चेतावनी",
+   "ticker": "Trump links shutdown to troop pullback from Europe, Asia",
+   "place": "वॉशिंगटन",
+   "countries": [
+    "United States of America"
+   ],
+   "leader": "Donald_Trump",
+   "leader_name": "डोनाल्ड ट्रंप",
+   "photo": "United_States_Capitol"
+  },
+  {
+   "text": "जर्मनी के सैक्सनी-अनहाल्ट राज्य में धुर-दक्षिणपंथी पार्टी एएफ़डी के उलरिख़ ज़ीगमुंड मुख्यमंत्री चुने गए. दूसरे दौर में उन्हें तिरासी में से चवालीस वोट मिले. चांसलर फ़्रीडरिख़ मर्त्ज़ ने इसे बड़ा मोड़ बताया है.",
+   "headline": "जर्मन राज्य में एएफ़डी को कमान",
+   "ticker": "AfD's Siegmund elected Saxony-Anhalt premier",
+   "place": "मैगडेबर्ग",
+   "countries": [
+    "Germany"
+   ],
+   "leader": "Friedrich_Merz",
+   "leader_name": "फ़्रीडरिख़ मर्त्ज़",
+   "photo": "Magdeburg"
+  },
+  {
+   "text": "पाकिस्तान ने अफ़ग़ानिस्तान के निमरोज़ प्रांत में हवाई हमले किए. अफ़ग़ान अधिकारियों के मुताबिक़ तीन सुरक्षाकर्मी मारे गए. पाकिस्तान का दावा है कि रेको डिक खदान हमले से जुड़े तीन दर्जन से ज़्यादा आतंकी मारे गए हैं.",
+   "headline": "अफ़ग़ानिस्तान में पाकिस्तानी हवाई हमले",
+   "ticker": "Pakistan airstrikes in Afghanistan's Nimroz",
+   "place": "निमरोज़",
+   "countries": [
+    "Pakistan",
+    "Afghanistan"
+   ],
+   "photo": "Zaranj"
+  },
+  {
+   "text": "प्रधानमंत्री नरेंद्र मोदी दस से सत्रह दिसंबर तक चेक गणराज्य, कनाडा, अमेरिका और बेल्जियम की यात्रा पर जाएँगे. विदेश मंत्रालय ने इसकी जानकारी दी है.",
+   "headline": "मोदी चार देशों की यात्रा पर",
+   "ticker": "Modi to visit Czechia, Canada, US, Belgium Dec 10-17",
+   "place": "नई दिल्ली",
+   "countries": [
+    "India",
+    "Czechia",
+    "Canada",
+    "United States of America",
+    "Belgium"
+   ],
+   "leader": "Narendra_Modi",
+   "leader_name": "नरेंद्र मोदी",
+   "photo": "Prague"
+  },
+  {
+   "text": "बीजिंग में चीन के विदेश मंत्री वांग यी और रूस की सुरक्षा परिषद के सचिव सर्गेई शोइगु की मुलाक़ात हुई. दोनों देशों ने रणनीतिक तालमेल और सुरक्षा सहयोग और गहरा करने पर सहमति जताई.",
+   "headline": "चीन-रूस सुरक्षा सहयोग बढ़ेगा",
+   "ticker": "Wang Yi, Shoigu agree deeper China-Russia coordination",
+   "place": "बीजिंग",
+   "countries": [
+    "China",
+    "Russia"
+   ],
+   "leader": "Wang_Yi",
+   "leader_name": "वांग यी",
+   "photo": "Zhongnanhai"
+  },
+  {
+   "text": "वॉल स्ट्रीट जर्नल के मुताबिक़ चीन का निर्यात नवंबर में पिछले साल के मुक़ाबले तीस प्रतिशत से ज़्यादा बढ़ गया. यह चीन की अर्थव्यवस्था के लिए बड़ी राहत मानी जा रही है.",
+   "headline": "चीन का निर्यात तीस फ़ीसदी उछला",
+   "ticker": "China's November exports jump over 30%",
+   "place": "शंघाई",
+   "countries": [
+    "China"
+   ],
+   "photo": "Port_of_Shanghai"
+  },
+  {
+   "text": "रॉयटर्स के मुताबिक़ चीनी इंजीनियरों ने ईरान की एक विमान इंजन फ़ैक्ट्री में ढलाई की आधुनिक मशीनें लगाई हैं. यह फ़ैक्ट्री एक ऐसी कंपनी चलाती है जिस पर अमेरिका ने प्रतिबंध लगा रखे हैं.",
+   "headline": "ईरानी इंजन फ़ैक्ट्री में चीनी मशीनें",
+   "ticker": "Reuters: Chinese engineers equip Iranian aero-engine plant",
+   "place": "तेहरान",
+   "countries": [
+    "Iran",
+    "China"
+   ],
+   "photo": "Jet_engine"
+  },
+  {
+   "text": "अमेरिकी नौसेना ने संसद को बताया कि इस साल नौ विमानवाहक बेड़ों के चौदह नौसैनिकों ने आत्महत्या की और एक सौ चौबीस ने कोशिश की. मध्य पूर्व में तैनात बेड़ों में आठ मौतें हुईं.",
+   "headline": "नौसेना में आत्महत्या के आँकड़े",
+   "ticker": "US Navy: 14 suicides across 9 carrier groups this year",
+   "place": "वॉशिंगटन",
+   "countries": [
+    "United States of America"
+   ],
+   "photo": "USS_Theodore_Roosevelt_(CVN-71)"
+  },
+  {
+   "text": "ग़ज़ा में तूफ़ानी बारिश से एक लाख से ज़्यादा टेंट डूब गए या टूट गए, जिससे दो लाख बीस हज़ार से ज़्यादा लोग प्रभावित हैं. ठंड से पाँच दिन के एक बच्चे की मौत की ख़बर है.",
+   "headline": "ग़ज़ा में एक लाख टेंट तबाह",
+   "ticker": "Gaza storms damage over 100,000 tents",
+   "place": "ग़ज़ा",
+   "countries": [
+    "Palestine",
+    "Israel"
+   ],
+   "photo": "Gaza_City"
+  },
+  {
+   "text": "फ़्रांस के राष्ट्रपति इमैनुएल मैक्रों ने आठ नए परमाणु रिएक्टर बनाने की योजना की पुष्टि की है. इसके साथ फ़्रांस में प्रस्तावित नए रिएक्टरों की संख्या चौदह हो जाएगी.",
+   "headline": "फ़्रांस बनाएगा आठ नए रिएक्टर",
+   "ticker": "Macron confirms eight new nuclear reactors",
+   "place": "पेरिस",
+   "countries": [
+    "France"
+   ],
+   "leader": "Emmanuel_Macron",
+   "leader_name": "इमैनुएल मैक्रों",
+   "photo": "Flamanville_Nuclear_Power_Plant"
+  },
+  {
+   "text": "ब्रिटेन में मई दो हज़ार सत्ताईस से सोलह साल से कम उम्र के बच्चे इंस्टाग्राम, स्नैपचैट और टिकटॉक पर अकाउंट नहीं रख पाएँगे. सरकार ने इसका ऐलान किया है.",
+   "headline": "ब्रिटेन: बच्चों पर सोशल मीडिया बैन",
+   "ticker": "UK social media ban for under-16s from May 2027",
+   "place": "लंदन",
+   "countries": [
+    "United Kingdom"
+   ],
+   "photo": "Palace_of_Westminster"
+  },
+  {
+   "text": "कीनिया की एक अदालत ने अमेरिका के साथ हुए एक दशमलव छह अरब डॉलर के स्वास्थ्य सहयोग समझौते को संविधान के ख़िलाफ़ बताकर रद्द कर दिया. इसके साथ डेटा साझा करने का एक समझौता भी रद्द हो गया.",
+   "headline": "कीनिया में अमेरिकी समझौता रद्द",
+   "ticker": "Kenyan court voids $1.6bn US health deal",
+   "place": "नैरोबी",
+   "countries": [
+    "Kenya",
+    "United States of America"
+   ],
+   "photo": "Nairobi"
+  },
+  {
+   "text": "बोलीविया के सांता क्रूज़ में क़रीब बत्तीस हथियारबंद नक़ाबपोश एक निजी अस्पताल में घुस गए और ब्राज़ील के ड्रग माफ़िया सरगना जूनियर अल्मेडा को छुड़ा ले गए. ब्राज़ील में वह कम से कम चालीस हत्याओं के मामले में वांछित है.",
+   "headline": "अस्पताल से माफ़िया सरगना छुड़ाया",
+   "ticker": "Gunmen free Brazilian crime boss from Bolivian clinic",
+   "place": "सांता क्रूज़",
+   "countries": [
+    "Bolivia",
+    "Brazil"
+   ],
+   "photo": "Santa_Cruz_de_la_Sierra"
+  },
+  {
+   "text": "और आख़िर में कारोबार की दुनिया से. टेस्ला और स्पेसएक्स के विलय की बातचीत टूट गई. वॉल स्ट्रीट जर्नल के मुताबिक़ इस हफ़्ते टेस्ला की बाज़ार क़ीमत क़रीब दो सौ तेईस अरब डॉलर घट गई.",
+   "headline": "टेस्ला-स्पेसएक्स विलय टूटा",
+   "ticker": "Tesla-SpaceX merger talks collapse",
+   "place": "ऑस्टिन",
+   "countries": [
+    "United States of America"
+   ],
+   "leader": "Elon_Musk",
+   "leader_name": "एलन मस्क",
+   "photo": "Gigafactory_Texas"
+  }
+ ]
+}
