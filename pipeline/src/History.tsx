@@ -127,7 +127,8 @@ const Element: React.FC<{el: any; cam: any; appear: number; t: number}> = ({el, 
   const at = (ll: number[]) => toScreen(ll, cam);
 
   if (el.type === 'arrow') {
-    const pts = [el.from, ...(el.via || []), el.to].map(at);
+    const via: number[][] = !el.via ? [] : Array.isArray(el.via[0]) ? el.via : el.via.reduce((a: number[][], v: number, i: number) => (i % 2 ? (a[a.length - 1].push(v), a) : (a.push([v]), a)), []);
+    const pts = [el.from, ...via, el.to].map(at);
     const prog = interpolate(lf, [0, 30], [0, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
     // smooth path through points (quadratic midpoints)
     let d = `M${pts[0][0]},${pts[0][1]}`;
@@ -256,6 +257,7 @@ const Element: React.FC<{el: any; cam: any; appear: number; t: number}> = ({el, 
 // ---------- the map ----------
 const MapLayer: React.FC<{cam: any; mode: any}> = ({cam, mode}) => {
   const feats = (world as any).features;
+  const c = proj([cam.lon, cam.lat]);
   const paths = useMemo(() => feats.map((f: any) => {
     // d3 wants clockwise outer rings; RFC7946 files are the other way round -> fix per polygon
     const g = f.geometry;
@@ -264,9 +266,12 @@ const MapLayer: React.FC<{cam: any; mode: any}> = ({cam, mode}) => {
       return geoArea(poly) > 2 * Math.PI ? rings.map((r: any[]) => r.slice().reverse()) : rings;
     };
     const geom = g.type === 'Polygon' ? {type: 'Polygon', coordinates: fixPoly(g.coordinates)} : {type: 'MultiPolygon', coordinates: g.coordinates.map(fixPoly)};
-    return {a3: f.properties.ADM0_A3, d: gp(geom as any) || ''};
+    const b = gp.bounds(geom as any);
+    return {a3: f.properties.ADM0_A3, d: gp(geom as any) || '', b};
   }), []);
-  const c = proj([cam.lon, cam.lat]);
+  // viewport in base coordinates (cull countries off screen)
+  const vx0 = c[0] - W / 2 / cam.z, vx1 = c[0] + W / 2 / cam.z, vy0 = c[1] - HT / 2 / cam.z, vy1 = c[1] + HT / 2 / cam.z;
+  const vis = paths.filter((p: any) => p.d && p.b[1][0] >= vx0 && p.b[0][0] <= vx1 && p.b[1][1] >= vy0 && p.b[0][1] <= vy1);
   const tr = `translate(${W / 2} ${HT / 2}) scale(${cam.z}) translate(${-c[0]} ${-c[1]})`;
   const glow = 0.55 + 0.45 * Math.sin(Date.now() * 0); // static
   return (
@@ -278,12 +283,10 @@ const MapLayer: React.FC<{cam: any; mode: any}> = ({cam, mode}) => {
       <rect width={W} height={HT} fill="url(#seaG)" />
       <g transform={tr}>
         {/* soft coastal halo */}
-        <g filter="url(#coast)" opacity={0.7}>
-          {paths.map((p: any, i: number) => <path key={'h' + i} d={p.d} fill="#3f7a78" />)}
-        </g>
-        {paths.map((p: any, i: number) => {
+        {vis.map((p: any, i: number) => <path key={'h' + p.a3 + i} d={p.d} fill="none" stroke="#3f7a78" strokeOpacity={0.55} strokeWidth={7} vectorEffect="non-scaling-stroke" strokeLinejoin="round" />)}
+        {vis.map((p: any, i: number) => {
           const hot = (mode.focus || []).includes(p.a3);
-          return <path key={i} d={p.d} fill={countryFill(p.a3, mode)} stroke={hot ? COL.gold : COL.border} strokeWidth={hot ? 2.2 : 0.9} vectorEffect="non-scaling-stroke" opacity={mode.dim && !hot && !['IND', 'PAK', 'BGD'].includes(p.a3) ? 0.75 : 1} />;
+          return <path key={p.a3 + i} d={p.d} fill={countryFill(p.a3, mode)} stroke={hot ? COL.gold : COL.border} strokeWidth={hot ? 2.2 : 0.9} vectorEffect="non-scaling-stroke" opacity={mode.dim && !hot && !['IND', 'PAK', 'BGD'].includes(p.a3) ? 0.75 : 1} />;
         })}
       </g>
     </svg>
