@@ -1,6 +1,6 @@
 import React, {useMemo} from 'react';
-import {AbsoluteFill, Audio, Img, Easing, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import {geoMercator, geoPath, geoArea} from 'd3-geo';
+import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, Easing, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {geoMercator, geoPath, geoArea, geoTransform} from 'd3-geo';
 import '@fontsource/noto-serif-devanagari/600.css';
 import '@fontsource/noto-serif-devanagari/800.css';
 import world from './world_ind.json';
@@ -54,10 +54,27 @@ function cameraAt(t: number) {
   return {k, lon, lat, z: z * drift, local: t - cur.start};
 }
 
-const toScreen = (ll: number[], cam: any) => {
+// pseudo-3D: tilt the map plane away from the viewer (computed per point, no CSS 3D = fast render)
+const TILT = ((H as any).tilt ?? 38) * Math.PI / 180;
+const DIST = 1600, SCALE = 1.32, OY = HT * 0.6;
+const tiltXY = (X: number, Y: number): number[] => {
+  // X,Y = flat screen coords relative to the tilt origin
+  // never let points pass the horizon (they would flip); squash them onto it instead
+  const z = Math.max(Y * Math.sin(TILT), -0.8 * DIST);
+  const f = DIST / (DIST + z);
+  if (Y * Math.sin(TILT) < -0.8 * DIST) Y = (-0.8 * DIST) / Math.sin(TILT);
+  return [W / 2 + X * f * SCALE, OY - 40 + Y * Math.cos(TILT) * f * SCALE, f];
+};
+const flat = (x: number, y: number, cam: any, c: number[]) => [(x - c[0]) * cam.z + W / 2, (y - c[1]) * cam.z + HT / 2];
+const toScreen3 = (ll: number[], cam: any) => {
   const c = proj([cam.lon, cam.lat]);
   const p = proj(ll);
-  return [(p[0] - c[0]) * cam.z + W / 2, (p[1] - c[1]) * cam.z + HT / 2];
+  const [fx, fy] = flat(p[0], p[1], cam, c);
+  return tiltXY(fx - W / 2, fy - OY);
+};
+const toScreen = (ll: number[], cam: any) => {
+  const r = toScreen3(ll, cam);
+  return [r[0], r[1]];
 };
 
 // ---------- small graphic pieces ----------
@@ -99,12 +116,12 @@ const Icon: React.FC<{kind: string; size?: number; color?: string}> = ({kind, si
 };
 
 // medallion: no photographs of real people — emblem + initials + name ribbon
-const Medal: React.FC<{name: string; role?: string; side?: string; initials?: string}> = ({name, role, side = 'IND', initials}) => {
+const Medal: React.FC<{name: string; role?: string; side?: string; initials?: string; photo?: string}> = ({name, role, side = 'IND', initials, photo}) => {
   const ring = side === 'PAK' ? COL.PAK : side === 'BGD' ? COL.BGD : side === 'USA' ? COL.USA : side === 'USSR' ? COL.USSR : COL.IND;
   return (
     <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
-      <div style={{width: 96, height: 96, borderRadius: 48, background: `radial-gradient(circle at 40% 35%, ${COL.cream}, #c9b88f)`, border: `5px solid ${COL.gold}`, boxShadow: `0 0 0 4px ${ring}, 0 8px 22px rgba(0,0,0,.6)`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: SERIF, fontWeight: 800, fontSize: 36, color: COL.ink}}>
-        {initials || name.split(' ').map((w) => w[0]).slice(0, 2).join('')}
+      <div style={{width: 120, height: 120, borderRadius: 60, overflow: 'hidden', background: `radial-gradient(circle at 40% 35%, ${COL.cream}, #c9b88f)`, border: `5px solid ${COL.gold}`, boxShadow: `0 0 0 4px ${ring}, 0 8px 22px rgba(0,0,0,.6)`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: SERIF, fontWeight: 800, fontSize: 36, color: COL.ink}}>
+        {photo ? <Img src={staticFile('hist/people/' + photo + '.jpg')} style={{width: '100%', height: '100%', borderRadius: '50%', objectFit: 'cover', filter: 'sepia(.25) contrast(1.05)'}} /> : (initials || name.split(' ').map((w) => w[0]).slice(0, 2).join(''))}
       </div>
       <div style={{marginTop: -10, background: ring, color: COL.cream, border: `2px solid ${COL.gold}`, fontFamily: SERIF, fontWeight: 800, fontSize: 24, padding: '1px 14px', whiteSpace: 'nowrap', boxShadow: '0 4px 10px rgba(0,0,0,.5)'}}>{name}</div>
       {role && <div style={{marginTop: 3, background: 'rgba(20,18,14,.8)', color: COL.cream, fontFamily: SANS, fontWeight: 600, fontSize: 20, padding: '0 10px', whiteSpace: 'nowrap'}}>{role}</div>}
@@ -119,7 +136,7 @@ const Card: React.FC<{children: React.ReactNode; w?: number}> = ({children, w = 
 );
 
 // ---------- overlay elements ----------
-const Element: React.FC<{el: any; cam: any; appear: number; t: number}> = ({el, cam, appear, t}) => {
+const Element: React.FC<{el: any; cam: any; appear: number; t: number; stand?: number}> = ({el, cam, appear, t, stand = 0}) => {
   const {fps} = useVideoConfig();
   const lf = Math.round((t - appear) * fps);
   if (lf < 0) return null;
@@ -177,7 +194,8 @@ const Element: React.FC<{el: any; cam: any; appear: number; t: number}> = ({el, 
 
   const posStyle = (ll: number[], dx = 0, dy = 0): React.CSSProperties => {
     const [x, y] = at(ll);
-    return {position: 'absolute', left: x + dx, top: y + dy, transform: `translate(-50%,-50%) scale(${pop})`};
+    const depth = Math.min(1.25, Math.max(0.7, toScreen3(ll, cam)[2]));
+    return {position: 'absolute', left: x + dx, top: y + dy, transform: `translate(-50%,${stand ? '-100%' : '-50%'}) scale(${pop * depth})`, transformOrigin: '50% 100%'};
   };
 
   if (el.type === 'label') {
@@ -211,7 +229,7 @@ const Element: React.FC<{el: any; cam: any; appear: number; t: number}> = ({el, 
       </div>
     );
   }
-  if (el.type === 'medal') return <div style={posStyle(el.at, el.dx || 0, el.dy || 0)}><Medal name={el.name} role={el.role} side={el.side} initials={el.initials} /></div>;
+  if (el.type === 'medal') return <div style={posStyle(el.at, el.dx || 0, el.dy || 0)}><Medal name={el.name} role={el.role} side={el.side} initials={el.initials} photo={el.photo} /></div>;
   if (el.type === 'stamp') {
     const s = interpolate(lf, [0, 6], [2.2, 1], {extrapolateRight: 'clamp'});
     return <div style={{...posStyle(el.at, el.dx || 0, el.dy || 0), transform: `translate(-50%,-50%) scale(${s}) rotate(-12deg)`}}><div style={{border: '5px solid #b3261e', color: '#b3261e', fontFamily: SERIF, fontWeight: 800, fontSize: 40, padding: '0 16px', background: 'rgba(240,228,200,.85)', whiteSpace: 'nowrap'}}>{el.text}</div></div>;
@@ -258,37 +276,38 @@ const Element: React.FC<{el: any; cam: any; appear: number; t: number}> = ({el, 
 const MapLayer: React.FC<{cam: any; mode: any}> = ({cam, mode}) => {
   const feats = (world as any).features;
   const c = proj([cam.lon, cam.lat]);
-  const paths = useMemo(() => feats.map((f: any) => {
-    // d3 wants clockwise outer rings; RFC7946 files are the other way round -> fix per polygon
+  const geoms = useMemo(() => feats.map((f: any) => {
     const g = f.geometry;
     const fixPoly = (rings: any[]) => {
       const poly = {type: 'Polygon', coordinates: rings} as any;
       return geoArea(poly) > 2 * Math.PI ? rings.map((r: any[]) => r.slice().reverse()) : rings;
     };
     const geom = g.type === 'Polygon' ? {type: 'Polygon', coordinates: fixPoly(g.coordinates)} : {type: 'MultiPolygon', coordinates: g.coordinates.map(fixPoly)};
-    const b = gp.bounds(geom as any);
-    return {a3: f.properties.ADM0_A3, d: gp(geom as any) || '', b};
+    return {a3: f.properties.ADM0_A3, geom, b: gp.bounds(geom as any)};
   }), []);
-  // viewport in base coordinates (cull countries off screen)
-  const vx0 = c[0] - W / 2 / cam.z, vx1 = c[0] + W / 2 / cam.z, vy0 = c[1] - HT / 2 / cam.z, vy1 = c[1] + HT / 2 / cam.z;
-  const vis = paths.filter((p: any) => p.d && p.b[1][0] >= vx0 && p.b[0][0] <= vx1 && p.b[1][1] >= vy0 && p.b[0][1] <= vy1);
-  const tr = `translate(${W / 2} ${HT / 2}) scale(${cam.z}) translate(${-c[0]} ${-c[1]})`;
-  const glow = 0.55 + 0.45 * Math.sin(Date.now() * 0); // static
+  // generous culling window in base coords (tilt shows more at the far edge)
+  const vx0 = c[0] - W / cam.z, vx1 = c[0] + W / cam.z, vy0 = c[1] - 1.6 * HT / cam.z, vy1 = c[1] + HT / cam.z;
+  const vis = geoms.filter((p: any) => p.b[1][0] >= vx0 && p.b[0][0] <= vx1 && p.b[1][1] >= vy0 && p.b[0][1] <= vy1);
+  const T = geoTransform({point(this: any, x: number, y: number) {
+    const [fx, fy] = flat(x, y, cam, c);
+    const r = tiltXY(fx - W / 2, fy - OY);
+    this.stream.point(r[0], r[1]);
+  }});
+  const pathGen = geoPath({stream: (s: any) => P0.stream(T.stream(s))} as any);
+  const drawn = vis.map((p: any) => ({a3: p.a3, d: pathGen(p.geom as any) || ''})).filter((p: any) => p.d);
+  // horizon line where the plane meets the "sky"
   return (
     <svg width={W} height={HT} style={{position: 'absolute', left: 0, top: 0}}>
       <defs>
-        <radialGradient id="seaG" cx="50%" cy="45%" r="75%"><stop offset="0%" stopColor={COL.sea} /><stop offset="100%" stopColor={COL.seaDeep} /></radialGradient>
-        <filter id="coast" x="-5%" y="-5%" width="110%" height="110%"><feMorphology operator="dilate" radius="0.6" in="SourceAlpha" result="d" /><feGaussianBlur in="d" stdDeviation="1.2" /><feComponentTransfer><feFuncA type="linear" slope="0.6" /></feComponentTransfer></filter>
+        <linearGradient id="seaG" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor={COL.seaDeep} /><stop offset="100%" stopColor={COL.sea} /></linearGradient>
       </defs>
       <rect width={W} height={HT} fill="url(#seaG)" />
-      <g transform={tr}>
-        {/* soft coastal halo */}
-        {vis.map((p: any, i: number) => <path key={'h' + p.a3 + i} d={p.d} fill="none" stroke="#3f7a78" strokeOpacity={0.55} strokeWidth={7} vectorEffect="non-scaling-stroke" strokeLinejoin="round" />)}
-        {vis.map((p: any, i: number) => {
-          const hot = (mode.focus || []).includes(p.a3);
-          return <path key={p.a3 + i} d={p.d} fill={countryFill(p.a3, mode)} stroke={hot ? COL.gold : COL.border} strokeWidth={hot ? 2.2 : 0.9} vectorEffect="non-scaling-stroke" opacity={mode.dim && !hot && !['IND', 'PAK', 'BGD'].includes(p.a3) ? 0.75 : 1} />;
-        })}
-      </g>
+      {drawn.map((p: any, i: number) => <path key={'x' + p.a3 + i} d={p.d} fill="#15130f" transform="translate(0 5)" />)}
+      {drawn.map((p: any, i: number) => <path key={'h' + p.a3 + i} d={p.d} fill="none" stroke="#3f7a78" strokeOpacity={0.55} strokeWidth={7} strokeLinejoin="round" />)}
+      {drawn.map((p: any, i: number) => {
+        const hot = (mode.focus || []).includes(p.a3);
+        return <path key={p.a3 + i} d={p.d} fill={countryFill(p.a3, mode)} stroke={hot ? COL.gold : COL.border} strokeWidth={hot ? 2.4 : 1} />;
+      })}
     </svg>
   );
 };
@@ -308,17 +327,28 @@ export const History: React.FC = () => {
   const glide = Math.min(2.2, Math.max(1.0, (scene.dur || 4) * 0.35));
   const fadeOut = cam.k + 1 < D.scenes.length ? D.scenes[cam.k + 1].start : D.total;
   const outA = interpolate(t, [fadeOut - 0.35, fadeOut], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const tilt: React.CSSProperties = {};
+  const mapEls = (scene.els || []).filter((e: any) => e.at || e.from);
+  const cardEls = (scene.els || []).filter((e: any) => !(e.at || e.from));
   return (
-    <AbsoluteFill style={{background: COL.seaDeep}}>
+    <AbsoluteFill style={{background: 'linear-gradient(#0b1a1d, #16343a)'}}>
+      <AbsoluteFill style={tilt}>
       <MapLayer cam={cam} mode={mode} />
-      {/* labels that belong to the map (always on, drawn at map scale) */}
+      {/* labels drawn on the map surface */}
       {(D.mapLabels || []).filter((l: any) => cam.z >= (l.minZ || 0) && cam.z <= (l.maxZ || 999) && (!l.from || cam.k >= l.from) && (l.until === undefined || cam.k < l.until)).map((l: any, i: number) => (
         <Element key={'ml' + i} el={{type: 'label', ...l}} cam={cam} appear={-10} t={t} />
       ))}
-      {/* scene overlays */}
+      <AbsoluteFill style={{opacity: outA, transformStyle: 'preserve-3d'}}>
+        {mapEls.map((el: any, i: number) => (
+          <Element key={cam.k + '-m' + i} el={el} cam={cam} appear={scene.start + glide * 0.6 + (el.delay ?? i * 0.7)} t={t} stand={1} />
+        ))}
+      </AbsoluteFill>
+      </AbsoluteFill>
+      {/* sky haze at the horizon */}
+      <AbsoluteFill style={{background: 'linear-gradient(rgba(8,16,18,.95) 0%, rgba(8,16,18,.0) 22%)', pointerEvents: 'none'}} />
       <AbsoluteFill style={{opacity: outA}}>
-        {(scene.els || []).map((el: any, i: number) => (
-          <Element key={cam.k + '-' + i} el={el} cam={cam} appear={scene.start + glide * 0.6 + (el.delay ?? i * 0.7)} t={t} />
+        {cardEls.map((el: any, i: number) => (
+          <Element key={cam.k + '-c' + i} el={el} cam={cam} appear={scene.start + glide * 0.6 + (el.delay ?? i * 0.7)} t={t} />
         ))}
       </AbsoluteFill>
       {/* paper grain + vignette */}
@@ -329,6 +359,11 @@ export const History: React.FC = () => {
         <div style={{background: '#d90f1d', color: '#fff', padding: '0 12px'}}>BORDER</div>
         <div style={{background: '#fff', color: '#d90f1d', padding: '0 12px'}}>NEWS</div>
       </div>
+      {(D.cutaways || []).map((c: any, i: number) => (
+        <Sequence key={'cut' + i} from={Math.round(c.at * FPS)} durationInFrames={Math.round(c.dur * FPS)}>
+          <Cutaway c={c} />
+        </Sequence>
+      ))}
       {scene.cta && <Cta t={t - scene.start} />}
       <Audio src={staticFile('hist/voice.m4a')} />
     </AbsoluteFill>
@@ -346,6 +381,23 @@ const Cta: React.FC<{t: number}> = ({t}) => {
       </div>
       <div style={{marginTop: 50, opacity: s, color: COL.cream, fontFamily: SERIF, fontWeight: 800, fontSize: 56}}>अगली कहानी कौन सी? कमेंट में बताइए</div>
       <div style={{opacity: s, background: COL.red, color: COL.cream, fontFamily: SERIF, fontWeight: 800, fontSize: 48, padding: '10px 44px', border: `4px solid ${COL.gold}`, borderRadius: 60}}>फ़ॉलो करें</div>
+    </AbsoluteFill>
+  );
+};
+
+const Cutaway: React.FC<{c: any}> = ({c}) => {
+  const f = useCurrentFrame();
+  const n = Math.round(c.dur * FPS);
+  const a = interpolate(f, [0, 10, n - 10, n], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const s = interpolate(f, [0, n], [1.04, 1.12]);
+  return (
+    <AbsoluteFill style={{opacity: a, background: '#000'}}>
+      <AbsoluteFill style={{transform: `scale(${s})`}}>
+        <OffthreadVideo src={staticFile('hist/' + c.file)} startFrom={Math.round((c.from || 0) * FPS)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+      </AbsoluteFill>
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, transparent 50%, rgba(0,0,0,.55) 100%)'}} />
+      <div style={{position: 'absolute', top: 0, left: 0, right: 0, height: 70, background: '#000'}} />
+      <div style={{position: 'absolute', bottom: 0, left: 0, right: 0, height: 70, background: '#000'}} />
     </AbsoluteFill>
   );
 };

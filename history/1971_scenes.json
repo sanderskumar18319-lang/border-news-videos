@@ -278,7 +278,8 @@
      "role": "अवामी लीग",
      "side": "BGD",
      "initials": "मु",
-     "delay": 2
+     "delay": 2,
+     "photo": "mujib"
     },
     {
      "type": "stat",
@@ -291,26 +292,28 @@
     {
      "type": "medal",
      "at": [
-      65.0,
-      33.5
+      61.0,
+      30.0
      ],
      "name": "याह्या ख़ान",
      "role": "सैन्य शासक",
      "side": "PAK",
      "initials": "या",
-     "delay": 9
+     "delay": 9,
+     "photo": "yahya"
     },
     {
      "type": "medal",
      "at": [
-      63.0,
-      26.5
+      62.5,
+      23.5
      ],
      "name": "भुट्टो",
      "role": "पश्चिम के नेता",
      "side": "PAK",
      "initials": "भु",
-     "delay": 10.5
+     "delay": 10.5,
+     "photo": "bhutto"
     }
    ]
   },
@@ -346,7 +349,8 @@
      "name": "शेख़ मुजीब",
      "side": "BGD",
      "initials": "मु",
-     "delay": 5
+     "delay": 5,
+     "photo": "mujib"
     },
     {
      "type": "stamp",
@@ -456,9 +460,9 @@
   },
   {
    "cam": {
-    "lon": 25.0,
-    "lat": 32.0,
-    "zoom": 1.25
+    "lon": 0.0,
+    "lat": 30.0,
+    "zoom": 1.12
    },
    "mode": {
     "usa": true,
@@ -474,19 +478,21 @@
      "name": "इंदिरा गांधी",
      "role": "प्रधानमंत्री",
      "initials": "इं",
-     "delay": 0.5
+     "delay": 0.5,
+     "photo": "indira"
     },
     {
      "type": "medal",
      "at": [
-      -95.0,
-      39.0
+      -88.0,
+      38.0
      ],
      "name": "निक्सन",
      "role": "अमेरिकी राष्ट्रपति",
      "side": "USA",
      "initials": "नि",
-     "delay": 4
+     "delay": 4,
+     "photo": "nixon"
     },
     {
      "type": "arrow",
@@ -516,6 +522,17 @@
      "y": 720,
      "w": 640,
      "delay": 13
+    },
+    {
+     "type": "medal",
+     "at": [
+      55.0,
+      12.0
+     ],
+     "name": "सैम मानेकशॉ",
+     "role": "सेना प्रमुख",
+     "photo": "manekshaw",
+     "delay": 12
     }
    ]
   },
@@ -1072,7 +1089,8 @@
      "name": "जेएफ़आर जैकब",
      "role": "मेजर जनरल, भारत",
      "initials": "जै",
-     "delay": 9
+     "delay": 9,
+     "photo": "jacob"
     },
     {
      "type": "medal",
@@ -1084,7 +1102,8 @@
      "role": "पाकिस्तानी कमांडर",
      "side": "PAK",
      "initials": "नि",
-     "delay": 12
+     "delay": 12,
+     "photo": "niazi"
     }
    ]
   },
@@ -1110,7 +1129,8 @@
      "name": "जगजीत सिंह अरोड़ा",
      "role": "भारत",
      "initials": "अ",
-     "delay": 1.5
+     "delay": 1.5,
+     "photo": "aurora"
     },
     {
      "type": "medal",
@@ -1122,7 +1142,8 @@
      "role": "पाकिस्तान",
      "side": "PAK",
      "initials": "नि",
-     "delay": 2
+     "delay": 2,
+     "photo": "niazi"
     },
     {
      "type": "doc",
@@ -1239,6 +1260,26 @@
    },
    "cta": true,
    "els": []
+  }
+ ],
+ "cutaways": [
+  {
+   "file": "clips/surrender_table.mp4",
+   "at": 1.2,
+   "dur": 10.0,
+   "from": 0
+  },
+  {
+   "file": "clips/language_1952.mp4",
+   "at": 60.2,
+   "dur": 5.0,
+   "from": 0
+  },
+  {
+   "file": "clips/surrender_table.mp4",
+   "at": 349.4,
+   "dur": 6.5,
+   "from": 3.0
   }
  ]
 }
