@@ -14,16 +14,25 @@ mkdir -p "$OUT"
 command -v ffmpeg >/dev/null || { apt-get update -qq && apt-get install -y -qq ffmpeg; }
 python3 -c "import edge_tts" 2>/dev/null || pip install --break-system-packages -q edge-tts
 [ -d "$P/node_modules/remotion" ] || (cd "$P" && npm ci --no-audit --no-fund)
-CHROME="$(command -v google-chrome || command -v chromium || true)"
-BROWSER_ARG=""; [ -n "$CHROME" ] && BROWSER_ARG="--browser-executable=$CHROME"
+# Remotion's own headless shell renders cleanly; the system Chrome produced broken (tiled) frames.
+# Fall back to the system browser only if the headless shell cannot be downloaded.
+BROWSER_ARG=""
+if ! (cd "$P" && npx remotion browser ensure >/dev/null 2>&1); then
+  CHROME="$(command -v google-chrome || command -v chromium || true)"
+  [ -n "$CHROME" ] && BROWSER_ARG="--browser-executable=$CHROME" && export BN_BROWSER="$CHROME"
+  echo "headless shell unavailable, using $CHROME"
+fi
 
 # 2. voice + photos + timeline (user's own recording in inbox/ wins over the free voice)
 AUD="$(ls "$REPO"/inbox/"$DATE".* 2>/dev/null | grep -Ei '\.(mp3|m4a|wav|aac|ogg)$' | head -1 || true)"
 if [ -n "$AUD" ]; then echo "using recording $AUD"; export BN_AUDIO="$AUD"; else echo "no recording in inbox/, using free voice"; fi
 (cd "$P" && python3 build.py "$EP")
+(cd "$P" && python3 make_sfx.py)   # original news sting under the opening montage
 
 # 3. render 1920x1080
 (cd "$P" && npx remotion render src/index.ts Duniya "$OUT/raw.mp4" $BROWSER_ARG --concurrency=2 --crf=23 --log=error)
+# re-render any broken frames (exit code 1 = some still broken: stop, don't publish a glitchy video)
+(cd "$P" && python3 fix_glitches.py "$OUT/raw.mp4")
 
 # 4. keep under GitHub's 100 MB file limit
 SIZE=$(stat -c%s "$OUT/raw.mp4")
