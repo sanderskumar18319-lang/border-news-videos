@@ -1309,16 +1309,100 @@
    "from": 0
   },
   {
-   "file": "clips/language_1952.mp4",
-   "at": 60.17,
-   "dur": 5.0,
+   "file": "clips/p2.mp4",
+   "at": 58.67,
+   "dur": 10.0,
+   "from": 0
+  },
+  {
+   "file": "clips/p12.mp4",
+   "at": 73.74,
+   "dur": 10.0,
+   "from": 0
+  },
+  {
+   "file": "clips/p13.mp4",
+   "at": 97.13,
+   "dur": 10.0,
+   "from": 0
+  },
+  {
+   "file": "clips/p14.mp4",
+   "at": 121.72,
+   "dur": 10.0,
+   "from": 0
+  },
+  {
+   "file": "clips/p15.mp4",
+   "at": 155.4,
+   "dur": 10.0,
+   "from": 0
+  },
+  {
+   "file": "clips/p16.mp4",
+   "at": 178.38,
+   "dur": 7.0,
+   "from": 0
+  },
+  {
+   "file": "clips/p3.mp4",
+   "at": 191.89,
+   "dur": 10.0,
+   "from": 0
+  },
+  {
+   "file": "clips/p4.mp4",
+   "at": 214.88,
+   "dur": 8.5,
+   "from": 0
+  },
+  {
+   "file": "clips/p5.mp4",
+   "at": 226.68,
+   "dur": 8.5,
+   "from": 0
+  },
+  {
+   "file": "clips/p6.mp4",
+   "at": 239.14,
+   "dur": 10.0,
+   "from": 0
+  },
+  {
+   "file": "clips/p7.mp4",
+   "at": 261.72,
+   "dur": 10.0,
+   "from": 0
+  },
+  {
+   "file": "clips/p10.mp4",
+   "at": 277.4,
+   "dur": 8.5,
+   "from": 0
+  },
+  {
+   "file": "clips/p8.mp4",
+   "at": 287.2,
+   "dur": 9.0,
+   "from": 0
+  },
+  {
+   "file": "clips/p9.mp4",
+   "at": 299.75,
+   "dur": 10.0,
    "from": 0
   },
   {
    "file": "clips/surrender_table.mp4",
-   "at": 349.366,
+   "at": 349.37,
    "dur": 6.5,
    "from": 3.0
+  },
+  {
+   "file": "clips/p11.mp4",
+   "at": 371.92,
+   "dur": 10.0,
+   "from": 0
   }
  ]
 }

@@ -330,10 +330,11 @@ export const History: React.FC = () => {
   const tilt: React.CSSProperties = {};
   const mapEls = (scene.els || []).filter((e: any) => e.at || e.from);
   const cardEls = (scene.els || []).filter((e: any) => !(e.at || e.from));
+  const covered = (D.cutaways || []).some((c: any) => t > c.at + 0.4 && t < c.at + c.dur - 0.4);
   return (
     <AbsoluteFill style={{background: 'linear-gradient(#0b1a1d, #16343a)'}}>
       <AbsoluteFill style={tilt}>
-      <MapLayer cam={cam} mode={mode} />
+      {!covered && <MapLayer cam={cam} mode={mode} />}
       {/* labels drawn on the map surface */}
       {(D.mapLabels || []).filter((l: any) => cam.z >= (l.minZ || 0) && cam.z <= (l.maxZ || 999) && (!l.from || cam.k >= l.from) && (l.until === undefined || cam.k < l.until)).map((l: any, i: number) => (
         <Element key={'ml' + i} el={{type: 'label', ...l}} cam={cam} appear={-10} t={t} />
