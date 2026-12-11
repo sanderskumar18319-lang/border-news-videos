@@ -207,57 +207,6 @@ const Item: React.FC<{it: any; dur: number}> = ({it, dur}) => {
   );
 };
 
-// ---------- one news item (11 Dec 2026 layout): big number on top, one big image box, slow zoom-in ----------
-const ZoomPhoto: React.FC<{file: string; local: number; dur: number; pos?: string}> = ({file, local, dur, pos = 'center'}) => {
-  const s = interpolate(local, [0, dur], [1.0, 1.18], {extrapolateRight: 'clamp'});
-  return (
-    <AbsoluteFill style={{overflow: 'hidden'}}>
-      <Img src={blur(file)!} style={{position: 'absolute', width: '110%', height: '110%', left: '-5%', top: '-5%', objectFit: 'cover'}} />
-      <Img src={img(file)!} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transform: `scale(${s})`}} />
-    </AbsoluteFill>
-  );
-};
-
-const ItemBox: React.FC<{it: any; dur: number}> = ({it, dur}) => {
-  const frame = useCurrentFrame();
-  const {fps} = useVideoConfig();
-  const enter = spring({frame, fps, config: {damping: 14}});
-  const pics: {file: string; leader: boolean}[] = [];
-  if (it.photoFile) pics.push({file: it.photoFile, leader: false});
-  if (it.leaderFile) pics.push({file: it.leaderFile, leader: true});
-  const cut = pics.length > 1 && dur > f(6) ? Math.floor(dur / 2) : dur + 1;
-  const seg = frame < cut ? 0 : Math.min(1, pics.length - 1);
-  const segLocal = seg === 0 ? frame : frame - cut;
-  const segDur = seg === 0 ? Math.min(cut, dur) : dur - cut;
-  const cur = pics[seg];
-  const flash = seg === 1 ? interpolate(segLocal, [0, 4], [0.6, 0], {extrapolateRight: 'clamp'}) : 0;
-  const wipeR = interpolate(frame, [0, 9], [0, 2200], {extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)});
-  const wipeY = interpolate(frame, [3, 13], [0, 2200], {extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)});
-  return (
-    <AbsoluteFill style={{fontFamily: FONT}}>
-      {/* big news number on top */}
-      <div style={{position: 'absolute', left: 0, right: 0, top: 96, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 22, transform: `scale(${0.6 + 0.4 * enter})`, opacity: enter}}>
-        <div style={{width: 92, height: 92, borderRadius: 46, background: C.red, border: `5px solid ${C.yellow}`, color: C.white, fontWeight: 800, fontSize: 52, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 8px 24px rgba(0,0,0,.6)'}}>{it.n}</div>
-        <div style={{color: C.yellow, fontWeight: 800, fontSize: 44}}>/ 20</div>
-      </div>
-      {/* one square picture box (photo fills it, no empty sides) */}
-      <Frame x={572} y={206} w={776} h={776}>
-        {cur ? <ZoomPhoto file={cur.file} local={segLocal} dur={segDur} pos={cur.leader ? 'center 25%' : 'center'} /> : <AbsoluteFill style={{background: C.navy2}} />}
-        {cur && cur.leader && it.leader_name && (
-          <div style={{position: 'absolute', left: 30, bottom: 34, background: C.red, color: C.white, fontWeight: 700, fontSize: 40, padding: '6px 22px', borderLeft: `10px solid ${C.yellow}`}}>{it.leader_name}</div>
-        )}
-        <AbsoluteFill style={{background: '#fff', opacity: flash}} />
-      </Frame>
-      {frame < 14 && (
-        <>
-          <div style={{position: 'absolute', top: 0, bottom: 0, left: -300 + wipeY, width: 300, background: C.yellow, transform: 'skewX(-12deg)'}} />
-          <div style={{position: 'absolute', top: 0, bottom: 0, left: -2200 + wipeR, width: 2200, background: C.red, transform: 'skewX(-12deg)', opacity: frame < 9 ? 1 : 0}} />
-        </>
-      )}
-    </AbsoluteFill>
-  );
-};
-
 // ---------- outro: follow CTA ----------
 const Outro: React.FC = () => {
   const frame = useCurrentFrame();
@@ -296,7 +245,7 @@ export const Duniya: React.FC = () => {
         const to = k + 1 < items.length ? f(items[k + 1].start) - 8 : outroStart;
         return (
           <Sequence key={k} from={from} durationInFrames={to - from}>
-            <ItemBox it={it} dur={to - from} />
+            <Item it={it} dur={to - from} />
           </Sequence>
         );
       })}
