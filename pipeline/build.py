@@ -39,6 +39,34 @@ def sh(*a):
 def duration(path):
     return float(sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path))
 
+GEMINI_MODEL = os.environ.get("BN_GEMINI_MODEL", "gemini-3.8-flash-tts")
+GEMINI_VOICE = os.environ.get("BN_GEMINI_VOICE", "Charon")
+
+def gemini_one(text, out):
+    """Sandeep's Google AI Studio voice (key in GEMINI_API_KEY): one line -> mp3."""
+    import base64
+    body = {"contents": [{"parts": [{"text": text}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE}}}}}
+    for attempt in range(10):
+        # busy/rate-limited: after 5 tries fall back to the older TTS model with the same voice
+        model = GEMINI_MODEL if attempt < 5 else "gemini-2.5-flash-preview-tts"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        try:
+            req = urllib.request.Request(url, data=json.dumps(body).encode(),
+                                         headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"})
+            r = json.load(urllib.request.urlopen(req, timeout=180, context=CTX))
+            pcm = base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-",
+                            "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
+                            "-b:a", "160k", out], input=pcm, check=True)
+            if os.path.getsize(out) > 1000:
+                return
+        except Exception as e:
+            print("gemini tts retry", attempt, type(e).__name__, str(e)[:120])
+        time.sleep(min(60, 8 + attempt * 10))
+    raise RuntimeError("Gemini TTS failed for: " + text[:40])
+
 async def tts_one(text, out):
     # free service sometimes rate-limits: retry with growing waits, keep the same voice for the whole video
     for attempt in range(8):
@@ -104,7 +132,14 @@ def tts_track(lines):
         for i, t in enumerate(lines):
             await tts_one(t, os.path.join(PUB, "tts", f"{i:02d}.mp3"))
     if not os.environ.get("BN_KEEP_TTS"):
-        asyncio.run(all_tts())
+        if os.environ.get("GEMINI_API_KEY"):
+            print(f"Gemini TTS {GEMINI_MODEL} voice {GEMINI_VOICE}")
+            for i, t in enumerate(lines):
+                gemini_one(t, os.path.join(PUB, "tts", f"{i:02d}.mp3"))
+        elif os.environ.get("BN_ALLOW_FREE_VOICE"):
+            asyncio.run(all_tts())
+        else:
+            raise SystemExit("No recording, no GEMINI_API_KEY: refusing to use the free computer voice")
     starts, t = [], MONTAGE
     listfile = os.path.join(PUB, "tts", "list.txt")
     sil = os.path.join(PUB, "tts", "gap.wav")

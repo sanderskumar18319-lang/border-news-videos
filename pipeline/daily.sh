@@ -25,7 +25,7 @@ fi
 
 # 2. voice + photos + timeline (user's own recording in inbox/ wins over the free voice)
 AUD="$(ls "$REPO"/inbox/"$DATE".* 2>/dev/null | grep -Ei '\.(mp3|m4a|wav|aac|ogg)$' | head -1 || true)"
-if [ -n "$AUD" ]; then echo "using recording $AUD"; export BN_AUDIO="$AUD"; else echo "no recording in inbox/, using free voice"; fi
+if [ -n "$AUD" ]; then echo "using recording $AUD"; export BN_AUDIO="$AUD"; elif [ -n "${GEMINI_API_KEY:-}" ]; then echo "no recording: using Google AI Studio voice ${BN_GEMINI_VOICE:-Charon}"; else echo "no recording and no GEMINI_API_KEY"; fi
 (cd "$P" && python3 build.py "$EP")
 (cd "$P" && python3 make_sfx.py)   # original news sting under the opening montage
 
