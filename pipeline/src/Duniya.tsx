@@ -213,7 +213,7 @@ const ZoomPhoto: React.FC<{file: string; local: number; dur: number; pos?: strin
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
       <Img src={blur(file)!} style={{position: 'absolute', width: '110%', height: '110%', left: '-5%', top: '-5%', objectFit: 'cover'}} />
-      <Img src={img(file)!} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'contain', objectPosition: pos, transform: `scale(${s})`}} />
+      <Img src={img(file)!} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transform: `scale(${s})`}} />
     </AbsoluteFill>
   );
 };
@@ -240,8 +240,8 @@ const ItemBox: React.FC<{it: any; dur: number}> = ({it, dur}) => {
         <div style={{width: 92, height: 92, borderRadius: 46, background: C.red, border: `5px solid ${C.yellow}`, color: C.white, fontWeight: 800, fontSize: 52, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 8px 24px rgba(0,0,0,.6)'}}>{it.n}</div>
         <div style={{color: C.yellow, fontWeight: 800, fontSize: 44}}>/ 20</div>
       </div>
-      {/* one big picture box */}
-      <Frame x={110} y={206} w={1700} h={776}>
+      {/* one square picture box (photo fills it, no empty sides) */}
+      <Frame x={572} y={206} w={776} h={776}>
         {cur ? <ZoomPhoto file={cur.file} local={segLocal} dur={segDur} pos={cur.leader ? 'center 25%' : 'center'} /> : <AbsoluteFill style={{background: C.navy2}} />}
         {cur && cur.leader && it.leader_name && (
           <div style={{position: 'absolute', left: 30, bottom: 34, background: C.red, color: C.white, fontWeight: 700, fontSize: 40, padding: '6px 22px', borderLeft: `10px solid ${C.yellow}`}}>{it.leader_name}</div>
