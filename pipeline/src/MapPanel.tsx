@@ -22,7 +22,7 @@ const HI: Record<string, string> = {
   'Greece': 'ग्रीस', 'Serbia': 'सर्बिया', 'Belarus': 'बेलारूस', 'Moldova': 'मोल्दोवा', 'Georgia': 'जॉर्जिया', 'Armenia': 'आर्मेनिया', 'Azerbaijan': 'अज़रबैजान',
   'Kazakhstan': 'कज़ाख़स्तान', 'Japan': 'जापान', 'South Korea': 'दक्षिण कोरिया', 'North Korea': 'उत्तर कोरिया', 'Taiwan': 'ताइवान', 'Philippines': 'फ़िलीपींस',
   'Vietnam': 'वियतनाम', 'Thailand': 'थाईलैंड', 'Cambodia': 'कंबोडिया', 'Malaysia': 'मलेशिया', 'Indonesia': 'इंडोनेशिया', 'Australia': 'ऑस्ट्रेलिया', 'New Zealand': 'न्यूज़ीलैंड',
-  'Sri Lanka': 'श्रीलंका', 'Canada': 'कनाडा', 'Mexico': 'मेक्सिको', 'Cuba': 'क्यूबा', 'Haiti': 'हैती', 'Venezuela': 'वेनेज़ुएला', 'Colombia': 'कोलंबिया', 'Ecuador': 'इक्वाडोर',
+  'Sri Lanka': 'श्रीलंका', 'Canada': 'कनाडा', 'Mexico': 'मेक्सिको', 'Cuba': 'क्यूबा', 'Uzbekistan': 'उज़्बेकिस्तान', 'Eritrea': 'इरिट्रिया', 'Haiti': 'हैती', 'Venezuela': 'वेनेज़ुएला', 'Colombia': 'कोलंबिया', 'Ecuador': 'इक्वाडोर',
   'Peru': 'पेरू', 'Brazil': 'ब्राज़ील', 'Bolivia': 'बोलीविया', 'Paraguay': 'पराग्वे', 'Argentina': 'अर्जेंटीना', 'Chile': 'चिली', 'Uruguay': 'उरुग्वे',
   'Sudan': 'सूडान', 'S. Sudan': 'दक्षिण सूडान', 'Ethiopia': 'इथियोपिया', 'Somalia': 'सोमालिया', 'Kenya': 'कीनिया', 'Nigeria': 'नाइजीरिया', 'Niger': 'नाइजर', 'Mali': 'माली',
   'Chad': 'चाड', 'Libya': 'लीबिया', 'Tunisia': 'ट्यूनीशिया', 'Algeria': 'अल्जीरिया', 'Morocco': 'मोरक्को', 'Dem. Rep. Congo': 'कांगो', 'South Africa': 'दक्षिण अफ़्रीका',
