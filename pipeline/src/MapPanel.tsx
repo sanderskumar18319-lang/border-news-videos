@@ -59,11 +59,19 @@ export const MapPanel: React.FC<{countries: string[]; w: number; h: number; loca
         {paths.filter((p) => !hl.includes(p.name)).map((p, i) => (
           <path key={i} d={p.d} fill="#13244a" stroke="#2c4f8a" strokeWidth={1} />
         ))}
-        {paths.filter((p) => hl.includes(p.name)).map((p, i) => (
-          <g key={'h' + i}>
-            <path d={p.d} fill={i === 0 ? C.red : '#a50c17'} stroke={C.yellow} strokeWidth={3} strokeOpacity={pulse} filter="url(#glow)" />
-          </g>
-        ))}
+        {paths.filter((p) => hl.includes(p.name)).map((p, i) => {
+          // the country's border is drawn line by line, then it fills with colour (one country after another)
+          const st = 8 + i * 14;
+          const draw = interpolate(local, [st, st + 36], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+          const fill = interpolate(local, [st + 26, st + 44], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+          return (
+            <g key={'h' + i}>
+              <path d={p.d} fill={i === 0 ? C.red : '#a50c17'} fillOpacity={fill} stroke="none" />
+              <path d={p.d} pathLength={1} fill="none" stroke={C.yellow} strokeWidth={4} strokeLinejoin="round"
+                strokeDasharray="1 1" strokeDashoffset={draw} strokeOpacity={draw > 0 ? 1 : pulse} filter="url(#glow)" />
+            </g>
+          );
+        })}
       </g>
     </svg>
   );
