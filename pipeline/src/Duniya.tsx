@@ -163,7 +163,7 @@ const Item: React.FC<{it: any; dur: number}> = ({it, dur}) => {
       {/* left: map with leader photo, or place card */}
       <Frame x={40} y={196} w={900} h={620}>
         {hasMap ? (
-          <MapPanel countries={it.countries} w={888} h={608} local={frame} />
+          <MapPanel countries={it.countries} w={888} h={608} local={frame} tilt />
         ) : (
           <AbsoluteFill>
             {photo && <Photo file={photo} local={frame} dur={dur} dir={-1} />}
