@@ -173,7 +173,7 @@ const Item: React.FC<{it: any; dur: number}> = ({it, dur}) => {
             </AbsoluteFill>
           </AbsoluteFill>
         )}
-        {leaderOnMap && hasMap && (
+        {false && leaderOnMap && hasMap && (
           <div style={{position: 'absolute', left: 24, bottom: 34, width: 280, height: 350, border: `5px solid ${C.white}`, overflow: 'hidden', boxShadow: '0 10px 40px rgba(0,0,0,.8)', transform: `translateY(${(1 - head) * 420}px)`}}>
             <Img src={img(it.leaderFile)!} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 20%'}} />
             {it.leader_name && <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, background: C.red, color: C.white, fontWeight: 700, fontSize: 24, padding: '4px 10px', lineHeight: 1.2}}>{it.leader_name}</div>}
@@ -183,9 +183,11 @@ const Item: React.FC<{it: any; dur: number}> = ({it, dur}) => {
 
       {/* right: news photo (second half shows leader full if available) */}
       <Frame x={980} y={196} w={900} h={620}>
-        {photo && (seg === 0 || !it.leaderFile || !it.photoFile
-          ? <Photo file={photo} local={segLocal} dur={dur} />
-          : <Photo file={it.leaderFile} local={segLocal} dur={dur} dir={-1} />)}
+        {/* person's photo on the right whenever Sandeep supplied one; otherwise the place photo */}
+        {it.leaderFile
+          ? <Photo file={it.leaderFile} local={frame} dur={dur} />
+          : (photo && <Photo file={photo} local={segLocal} dur={dur} />)}
+        {it.leaderFile && it.leader_name && <div style={{position: 'absolute', left: 24, bottom: 34, background: C.red, color: C.white, fontWeight: 700, fontSize: 36, padding: '4px 18px', borderLeft: `8px solid ${C.yellow}`}}>{it.leader_name}</div>}
         {!photo && <AbsoluteFill style={{background: C.navy2}} />}
         <AbsoluteFill style={{background: '#fff', opacity: flash}} />
       </Frame>
