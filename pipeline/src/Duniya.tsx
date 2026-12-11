@@ -207,9 +207,9 @@ const Item: React.FC<{it: any; dur: number}> = ({it, dur}) => {
   );
 };
 
-// ---------- one news item (11 Dec 2026 layout): big number on top, one big image box, slow zoom-out ----------
+// ---------- one news item (11 Dec 2026 layout): big number on top, one big image box, slow zoom-in ----------
 const ZoomPhoto: React.FC<{file: string; local: number; dur: number; pos?: string}> = ({file, local, dur, pos = 'center'}) => {
-  const s = interpolate(local, [0, dur], [1.18, 1.0], {extrapolateRight: 'clamp'});
+  const s = interpolate(local, [0, dur], [1.0, 1.18], {extrapolateRight: 'clamp'});
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
       <Img src={blur(file)!} style={{position: 'absolute', width: '110%', height: '110%', left: '-5%', top: '-5%', objectFit: 'cover'}} />
