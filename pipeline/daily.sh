@@ -37,7 +37,10 @@ if [ -n "$AUD" ]; then echo "using recording $AUD"; export BN_AUDIO="$AUD"; elif
 # 4. keep under GitHub's 100 MB file limit
 SIZE=$(stat -c%s "$OUT/raw.mp4")
 if [ "$SIZE" -gt 90000000 ]; then
-  ffmpeg -y -loglevel error -i "$OUT/raw.mp4" -c:v libx264 -preset veryfast -b:v 2500k -maxrate 3000k -bufsize 6000k -c:a copy -movflags +faststart "$OUT/video.mp4"
+  # bitrate from duration so the file lands near 85 MB (fixed 2500k overflowed 100 MB on a 6-min video)
+  RDUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT/raw.mp4")
+  VB=$(python3 -c "print(max(800, min(2500, int(85e6*8/float('$RDUR')/1000) - 200)))")
+  ffmpeg -y -loglevel error -i "$OUT/raw.mp4" -c:v libx264 -preset veryfast -b:v ${VB}k -maxrate $((VB*12/10))k -bufsize $((VB*2))k -c:a aac -b:a 128k -movflags +faststart "$OUT/video.mp4"
 else
   ffmpeg -y -loglevel error -i "$OUT/raw.mp4" -c copy -movflags +faststart "$OUT/video.mp4"
 fi
