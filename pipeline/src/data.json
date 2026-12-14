@@ -1,149 +1,55 @@
 {
- "date_hi": "13 दिसंबर 2026",
- "date_en": "13 DEC 2026",
+ "date_hi": "14 दिसंबर 2026",
+ "date_en": "14 DEC 2026",
  "montage": 3.0,
  "introStart": 3.0,
- "introDur": 7.402,
- "outroStart": 308.326,
- "total": 315.98,
+ "introDur": 8.352,
+ "outroStart": 316.485,
+ "total": 324.35,
  "items": [
   {
-   "text": "सबसे बड़ी ख़बर सर्बिया से. राजधानी बेलग्रेड के पास बारिच में प्रवा इस्क्रा नाम की विस्फोटक बनाने वाली फ़ैक्ट्री में ज़ोरदार धमाके हुए. गृह मंत्रालय के एक अधिकारी के मुताबिक़ ग्यारह लोगों की मौत हुई है और सोलह सौ से ज़्यादा लोग घायल हुए हैं. रक्षा मंत्री ब्रातिस्लाव गाशिच ने कहा कि तोड़फोड़ की आशंका से इनकार नहीं किया जा सकता.",
-   "headline": "सर्बिया में विस्फोटक फ़ैक्ट्री में धमाके",
-   "ticker": "Blasts at Serbian explosives plant kill 11",
-   "place": "बेलग्रेड",
+   "text": "सबसे बड़ी ख़बर अमेरिका से. मियामी के पास राष्ट्रपति ट्रंप के डोरल रिज़ॉर्ट में आज से दो दिन का जी-बीस शिखर सम्मेलन शुरू हो रहा है. चीन के राष्ट्रपति शी जिनपिंग, भारत के प्रधानमंत्री नरेंद्र मोदी और कनाडा के प्रधानमंत्री मार्क कार्नी समेत कई नेता मियामी पहुँच गए हैं. रूस के राष्ट्रपति पुतिन वीडियो के ज़रिए जुड़ेंगे, और सम्मेलन के आख़िर में ट्रंप शी जिनपिंग को डिनर देंगे.",
+   "headline": "मियामी में जी-20 सम्मेलन आज से",
+   "ticker": "G20 leaders gather at Trump's Doral resort",
+   "place": "मियामी",
    "countries": [
-    "Serbia"
-   ],
-   "leader": "Bratislav_Gašić",
-   "leader_name": "ब्रातिस्लाव गाशिच",
-   "photo": "Belgrade",
-   "n": 1,
-   "start": 10.852,
-   "dur": 18.692,
-   "photoFile": "p01.jpg",
-   "leaderFile": null
-  },
-  {
-   "text": "अमेरिका में सरकारी शटडाउन टल गया है. सीनेट ने अस्थायी फ़ंडिंग बिल को बयासी के मुक़ाबले चौदह वोट से पास कर दिया और अब यह बिल राष्ट्रपति ट्रंप के पास जाएगा. यह बिल उन्नीस मार्च तक सरकार का ख़र्च चलाएगा, लेकिन इसमें ईरान युद्ध के लिए माँगे गए क़रीब सड़सठ अरब डॉलर शामिल नहीं हैं.",
-   "headline": "अमेरिका में शटडाउन टला",
-   "ticker": "US Senate passes stopgap 82-14, shutdown averted",
-   "place": "वॉशिंगटन",
-   "countries": [
-    "United States of America"
+    "United States of America",
+    "China",
+    "Russia"
    ],
    "leader": "Donald_Trump",
    "leader_name": "डोनाल्ड ट्रंप",
-   "photo": "United_States_Capitol",
-   "n": 2,
-   "start": 29.993,
-   "dur": 18.002,
-   "photoFile": "p02.jpg",
-   "leaderFile": "l02.jpg"
+   "photo": "Miami",
+   "n": 1,
+   "start": 11.802,
+   "dur": 23.232,
+   "photoFile": "p01.jpg",
+   "leaderFile": "l01.jpg"
   },
   {
-   "text": "बेल्जियम के प्रधानमंत्री बार्ट डी वेवर ने इस्तीफ़ा दे दिया है. उन्होंने अपना इस्तीफ़ा राजा फ़िलिप को सौंपा और अब उनकी सरकार कार्यवाहक के तौर पर काम करेगी. देश में फ़रवरी में ही चुनाव हो सकते हैं, और इससे यूरोपीय संघ के बजट और यूक्रेन की मदद पर भी असर पड़ सकता है.",
-   "headline": "बेल्जियम के प्रधानमंत्री का इस्तीफ़ा",
-   "ticker": "Belgian PM Bart De Wever resigns",
-   "place": "ब्रसेल्स",
+   "text": "सऊदी अरब के क्राउन प्रिंस मोहम्मद बिन सलमान ने जी-बीस के लिए अपना मियामी दौरा रद्द कर दिया है. रिपोर्टों के मुताबिक़ इसकी वजह यमन के हूतियों के सऊदी अरब पर बढ़ते हमले हैं. उनकी जगह रक्षा मंत्री प्रिंस ख़ालिद बिन सलमान पहुँचे हैं, जो एक्सियोस के मुताबिक़ ट्रंप से ईरान के साथ तनाव कम करने की अपील करेंगे.",
+   "headline": "सऊदी क्राउन प्रिंस का दौरा रद्द",
+   "ticker": "MBS cancels G20 trip amid Houthi attacks",
+   "place": "रियाद",
    "countries": [
-    "Belgium"
-   ],
-   "leader": "Bart_De_Wever",
-   "leader_name": "बार्ट डी वेवर",
-   "photo": "Royal_Palace_of_Brussels",
-   "n": 3,
-   "start": 48.445,
-   "dur": 16.132,
-   "photoFile": "p03.jpg",
-   "leaderFile": null
-  },
-  {
-   "text": "यमन के हूतियों ने सऊदी अरब पर हमले तेज़ कर दिए हैं. हूतियों का दावा है कि उन्होंने जेद्दा बंदरगाह और पूरब-पश्चिम तेल पाइपलाइन के एक पंपिंग स्टेशन समेत पाँच ठिकानों को निशाना बनाया. सऊदी गठबंधन के मुताबिक़ रियाद की तरफ़ दाग़ी गई दो मिसाइलें और दो ड्रोन मार गिराए गए.",
-   "headline": "हूतियों के सऊदी अरब पर हमले",
-   "ticker": "Houthis target Jeddah port, Saudi oil pipeline",
-   "place": "जेद्दा",
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ],
-   "photo": "Jeddah",
-   "n": 4,
-   "start": 65.027,
-   "dur": 16.602,
-   "photoFile": "p04.jpg",
-   "leaderFile": null
-  },
-  {
-   "text": "इसराइल में नई आइज़नकोट सरकार के ख़िलाफ़ दक्षिणपंथी प्रदर्शनकारियों ने तेल अवीव का अयालोन हाईवे घंटों तक जाम रखा. पुलिस ने चौबीस लोगों को गिरफ़्तार किया और पाँच पुलिसकर्मी घायल हुए. पूर्व मंत्री इतमार बेन ग्विर पर भी पानी की बौछार पड़ी.",
-   "headline": "तेल अवीव में हाईवे जाम, हंगामा",
-   "ticker": "Right-wing protesters block Tel Aviv highway, 24 held",
-   "place": "तेल अवीव",
-   "countries": [
-    "Israel"
-   ],
-   "leader": "Itamar_Ben-Gvir",
-   "leader_name": "इतमार बेन ग्विर",
-   "photo": "Tel_Aviv",
-   "n": 5,
-   "start": 82.079,
-   "dur": 14.842,
-   "photoFile": "p05.jpg",
-   "leaderFile": null
-  },
-  {
-   "text": "इसराइली टीवी चैनल एन बारह की रिपोर्ट के मुताबिक़ पूर्व प्रधानमंत्री बिन्यामिन नेतन्याहू ने सत्ता सौंपते समय नए प्रधानमंत्री गादी आइज़नकोट पर ईरान पर तुरंत हमला करने का दबाव डाला. दोनों के बीच यह बैठक क़रीब दो घंटे चली.",
-   "headline": "नेतन्याहू ने ईरान पर हमले को कहा",
-   "ticker": "Report: Netanyahu urged Eisenkot to strike Iran",
-   "place": "यरुशलम",
-   "countries": [
-    "Israel",
-    "Iran"
-   ],
-   "leader": "Benjamin_Netanyahu",
-   "leader_name": "बिन्यामिन नेतन्याहू",
-   "photo": "Jerusalem",
-   "n": 6,
-   "start": 97.37,
-   "dur": 13.772,
-   "photoFile": "p06.jpg",
-   "leaderFile": null
-  },
-  {
-   "text": "ग़ज़ा में इसराइली हमले जारी हैं. अल जज़ीरा के मुताबिक़ ताज़ा हमलों में पाँच फ़लस्तीनी मारे गए, जिनमें एक गर्भवती महिला और उसका पति भी शामिल हैं. हमास ने नई इसराइली सरकार पर हमले बढ़ाने का आरोप लगाया है.",
-   "headline": "ग़ज़ा हमलों में पाँच की मौत",
-   "ticker": "Pregnant woman, husband among 5 killed in Gaza",
-   "place": "ग़ज़ा",
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "photo": "Gaza_City",
-   "n": 7,
-   "start": 111.592,
-   "dur": 12.642,
-   "photoFile": "p07.jpg",
-   "leaderFile": null
-  },
-  {
-   "text": "यमन के ताइज़ शहर में हालात और बिगड़ गए हैं. यमन सरकार के मुताबिक़ हूतियों ने शहर का टेलीफ़ोन और इंटरनेट काट दिया है और आख़िरी रास्ता भी बंद कर दिया है. शहर की घेराबंदी को सत्तर दिन हो चुके हैं.",
-   "headline": "ताइज़ में फ़ोन-इंटरनेट बंद",
-   "ticker": "Houthis cut Taiz communications, tighten siege",
-   "place": "ताइज़",
-   "countries": [
+    "Saudi Arabia",
+    "United States of America",
+    "Iran",
     "Yemen"
    ],
-   "photo": "Taiz",
-   "n": 8,
-   "start": 124.684,
-   "dur": 11.652,
-   "photoFile": "p08.jpg",
+   "leader": "Mohammed_bin_Salman",
+   "leader_name": "मोहम्मद बिन सलमान",
+   "photo": "Riyadh",
+   "n": 2,
+   "start": 35.483,
+   "dur": 20.872,
+   "photoFile": "p02.jpg",
    "leaderFile": null
   },
   {
-   "text": "होर्मुज़ जलडमरूमध्य में एक और तेल टैंकर पर हमला हुआ है. ब्रिटेन की समुद्री एजेंसी यूकेएमटीओ के मुताबिक़ बाहर जा रहे इस टैंकर पर किसी अज्ञात चीज़ से हमला हुआ. अमेरिकी सेना का कहना है कि नाकाबंदी शुरू होने के बाद से एक सौ सत्तर जहाज़ों को वापस मोड़ा जा चुका है.",
-   "headline": "होर्मुज़ में टैंकर पर हमला",
-   "ticker": "UKMTO: tanker hit by projectile in Hormuz",
+   "text": "होर्मुज़ जलडमरूमध्य में तनाव और बढ़ गया है. ईरान के रिवोल्यूशनरी गार्ड्स की नौसेना का दावा है कि रविवार से पाँच टैंकर समुद्री बारूदी सुरंगों से टकराए और उनमें आग लग गई. लेकिन अमेरिकी सेंट्रल कमांड का कहना है कि कोई जहाज़ निशाना नहीं बना.",
+   "headline": "होर्मुज़ में पाँच टैंकरों का दावा",
+   "ticker": "IRGC claims 5 tankers hit mines; CENTCOM denies",
    "place": "होर्मुज़",
    "countries": [
     "Iran",
@@ -151,204 +57,287 @@
     "United States of America"
    ],
    "photo": "Strait_of_Hormuz",
-   "n": 9,
-   "start": 136.785,
-   "dur": 17.642,
-   "photoFile": "p09.jpg",
+   "n": 3,
+   "start": 56.805,
+   "dur": 14.362,
+   "photoFile": "p03.jpg",
    "leaderFile": null
   },
   {
-   "text": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने कहा है कि सऊदी अरब को अमेरिका की नागरिक परमाणु तकनीक तभी मिलेगी, जब वह पहले इसराइल के साथ राजनयिक संबंध बनाएगा.",
-   "headline": "सऊदी परमाणु तकनीक पर ट्रंप की शर्त",
-   "ticker": "Trump ties Saudi nuclear deal to Israel ties",
-   "place": "रियाद",
-   "countries": [
-    "United States of America",
-    "Saudi Arabia",
-    "Israel"
-   ],
-   "leader": "Donald_Trump",
-   "leader_name": "डोनाल्ड ट्रंप",
-   "photo": "Riyadh",
-   "n": 10,
-   "start": 154.877,
-   "dur": 10.072,
-   "photoFile": "p10.jpg",
-   "leaderFile": "l10.jpg"
-  },
-  {
-   "text": "जापान ने उत्तरी द्वीप होक्काइडो में लंबी दूरी की हाइपरसोनिक ग्लाइड मिसाइलें तैनात कर दी हैं. यह ठिकाना विवादित कुरील द्वीपों से क़रीब ढाई सौ किलोमीटर दूर है. रूस ने इसका विरोध किया है और चीन ने भी गहरी चिंता जताई है.",
-   "headline": "जापान की नई मिसाइलें, रूस नाराज़",
-   "ticker": "Japan deploys glide missiles in Hokkaido; Russia protests",
-   "place": "होक्काइडो",
-   "countries": [
-    "Japan",
-    "Russia",
-    "China"
-   ],
-   "photo": "Hokkaido",
-   "n": 11,
-   "start": 165.399,
-   "dur": 14.552,
-   "photoFile": "p11.jpg",
-   "leaderFile": null
-  },
-  {
-   "text": "अमेरिका के मियामी में चौदह दिसंबर से जी बीस शिखर सम्मेलन शुरू हो रहा है. राष्ट्रपति ट्रंप ने इसमें दक्षिण अफ़्रीका को नहीं बुलाया है. रूस की तरफ़ से विदेश मंत्री लावरोव आएँगे, जबकि फ़्रांस के राष्ट्रपति मैक्रों ने ज़ेलेंस्की को भी बुलाने की माँग की है.",
-   "headline": "जी बीस से दक्षिण अफ़्रीका बाहर",
-   "ticker": "Trump excludes South Africa from Miami G20",
-   "place": "मियामी",
-   "countries": [
-    "United States of America",
-    "South Africa",
-    "Russia",
-    "France",
-    "Ukraine"
-   ],
-   "leader": "Donald_Trump",
-   "leader_name": "डोनाल्ड ट्रंप",
-   "photo": "Miami",
-   "n": 12,
-   "start": 180.401,
-   "dur": 16.132,
-   "photoFile": "p12.jpg",
-   "leaderFile": "l12.jpg"
-  },
-  {
-   "text": "यूक्रेन पर रूसी हमले रुक नहीं रहे. राष्ट्रपति ज़ेलेंस्की के मुताबिक़ एक दिन में रूस ने अट्ठाईस बैलिस्टिक और तीस से ज़्यादा क्रूज़ मिसाइलें दाग़ीं. पिछले एक दिन में पूरे यूक्रेन में इकतीस लोग मारे गए और बानवे घायल हुए.",
-   "headline": "एक दिन में इकतीस यूक्रेनी मरे",
-   "ticker": "Russian attacks kill 31 across Ukraine in a day",
-   "place": "यूक्रेन",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ],
-   "leader": "Volodymyr_Zelenskyy",
-   "leader_name": "वोलोदिमिर ज़ेलेंस्की",
-   "photo": "Odesa",
-   "n": 13,
-   "start": 196.982,
-   "dur": 13.322,
-   "photoFile": "p13.jpg",
-   "leaderFile": null
-  },
-  {
-   "text": "यूक्रेन ने भी रूस के अंदर बड़े हमले किए हैं. यूक्रेनी सेना के मुताबिक़ वेलिकी नोवगोरोद में प्लानेटा माइक्रोइलेक्ट्रॉनिक प्लांट को निशाना बनाया गया, जो इस्कंदर और किंझल मिसाइलों के पुर्ज़ों से जुड़ा है. तुला इलाक़े के एक केमिकल प्लांट पर भी हमले की ख़बर है.",
-   "headline": "रूस के मिसाइल पुर्ज़ा प्लांट पर हमला",
-   "ticker": "Ukraine strikes Russian microelectronics plant",
-   "place": "वेलिकी नोवगोरोद",
+   "text": "रूस ने यूक्रेन पर फिर बड़ा हमला किया है. राष्ट्रपति ज़ेलेंस्की के मुताबिक़ रात भर के हमलों में छह इलाक़ों में अहम ढाँचे को नुक़सान पहुँचा और ज़ितोमिर शहर पूरी तरह अँधेरे में डूब गया. ज़ेलेंस्की ने बताया कि पिछले एक हफ़्ते में रूस ने क़रीब सत्रह सौ चालीस ड्रोन, लगभग पंद्रह सौ बम और अस्सी से ज़्यादा मिसाइलें दाग़ीं.",
+   "headline": "रूसी हमले, ज़ितोमिर में ब्लैकआउट",
+   "ticker": "Russian strikes black out Zhytomyr",
+   "place": "ज़ितोमिर",
    "countries": [
     "Ukraine",
     "Russia"
    ],
-   "photo": "Veliky_Novgorod",
-   "n": 14,
-   "start": 210.754,
-   "dur": 13.242,
-   "photoFile": "p14.jpg",
+   "leader": "Volodymyr_Zelenskyy",
+   "leader_name": "वोलोदिमिर ज़ेलेंस्की",
+   "photo": "Zhytomyr",
+   "n": 4,
+   "start": 71.617,
+   "dur": 20.992,
+   "photoFile": "p04.jpg",
    "leaderFile": null
   },
   {
-   "text": "यूरोप में शनिवार को बड़े प्रदर्शन हुए. इटली की राजधानी रोम में हज़ारों लोगों ने मेलोनी सरकार की नीतियों और महँगाई के ख़िलाफ़ मार्च किया. जर्मनी के बर्लिन में हज़ारों लोगों ने धुर दक्षिणपंथी नेता उलरिख ज़ीगमुंड के राज्य प्रमुख बनने के विरोध में रैली की.",
-   "headline": "रोम और बर्लिन में बड़े प्रदर्शन",
-   "ticker": "Mass protests in Rome and Berlin",
-   "place": "बर्लिन",
+   "text": "रूस के रक्षा मंत्रालय ने दावा किया है कि उसने यूक्रेन के ओडेसा के पास तीन मालवाहक जहाज़ों पर हमला किया. रूस का कहना है कि इन जहाज़ों में सैन्य सामान था. समाचार एजेंसी रॉयटर्स इस दावे की स्वतंत्र पुष्टि नहीं कर सकी.",
+   "headline": "ओडेसा के पास जहाज़ों पर हमला",
+   "ticker": "Russia says it hit 3 cargo ships near Odesa",
+   "place": "ओडेसा",
    "countries": [
-    "Italy",
-    "Germany"
+    "Ukraine",
+    "Russia"
    ],
-   "photo": "Brandenburg_Gate",
-   "n": 15,
-   "start": 224.446,
-   "dur": 16.222,
-   "photoFile": "p15.jpg",
+   "photo": "Odesa",
+   "n": 5,
+   "start": 93.058,
+   "dur": 14.222,
+   "photoFile": "p05.jpg",
    "leaderFile": null
   },
   {
-   "text": "गिनी की भ्रष्टाचार विरोधी अदालत ने पूर्व राष्ट्रपति अल्फ़ा कोंडे और फ़्रांसीसी अरबपति विन्सेंट बोलोरे को पेश होने का समन भेजा है. मामला दो हज़ार ग्यारह के एक बंदरगाह सौदे से जुड़ा है और दोनों को बाईस मार्च को अदालत में आना होगा.",
-   "headline": "गिनी में पूर्व राष्ट्रपति को समन",
-   "ticker": "Guinea court summons ex-president Conde, Bollore",
-   "place": "कोनाक्री",
-   "countries": [
-    "Guinea",
-    "France"
-   ],
-   "leader": "Alpha_Condé",
-   "leader_name": "अल्फ़ा कोंडे",
-   "photo": "Conakry",
-   "n": 16,
-   "start": 241.118,
-   "dur": 14.792,
-   "photoFile": "p16.jpg",
-   "leaderFile": null
-  },
-  {
-   "text": "रिपोर्ट्स के मुताबिक़ अमेरिका में इसराइल के राजदूत येखिएल लाइटर ने इस्तीफ़ा दे दिया है. लाइटर को नेतन्याहू का समर्थक माना जाता है और उन्होंने अपना इस्तीफ़ा नए प्रधानमंत्री आइज़नकोट को सौंपा.",
-   "headline": "अमेरिका में इसराइली राजदूत का इस्तीफ़ा",
-   "ticker": "Israel's US ambassador Leiter reportedly resigns",
-   "place": "वॉशिंगटन",
-   "countries": [
-    "Israel",
-    "United States of America"
-   ],
-   "leader": "Yechiel_Leiter",
-   "leader_name": "येखिएल लाइटर",
-   "photo": "Washington,_D.C.",
-   "n": 17,
-   "start": 256.359,
-   "dur": 11.612,
-   "photoFile": "p17.jpg",
-   "leaderFile": null
-  },
-  {
-   "text": "अमेरिकी संसद के निचले सदन ने ईरान के साथ जंग ख़त्म करने का प्रस्ताव पास किया है. इसके पक्ष में दो सौ तेरह और विरोध में दो सौ आठ वोट पड़े. यह प्रस्ताव बाध्यकारी नहीं है, यानी इससे युद्ध अपने आप नहीं रुकेगा.",
-   "headline": "ईरान युद्ध रोकने का प्रस्ताव पास",
-   "ticker": "US House passes nonbinding Iran war resolution",
+   "text": "फ़ाइनेंशियल टाइम्स की रिपोर्ट के मुताबिक़ राष्ट्रपति ट्रंप और ज़ेलेंस्की के बीच फ़ोन पर हुई बातचीत काफ़ी तनाव भरी रही. रिपोर्ट के अनुसार ट्रंप ने ज़ेलेंस्की से जल्द शांति समझौता करने को कहा. ट्रंप ने यह भी कहा कि वे यूक्रेन तभी जाएँगे जब वहाँ शांति हो जाएगी.",
+   "headline": "ट्रंप-ज़ेलेंस्की की तनाव भरी बातचीत",
+   "ticker": "FT: tense Trump-Zelensky call",
    "place": "वॉशिंगटन",
    "countries": [
     "United States of America",
-    "Iran"
-   ],
-   "photo": "United_States_Capitol",
-   "n": 18,
-   "start": 268.421,
-   "dur": 13.122,
-   "photoFile": "p18.jpg",
-   "leaderFile": null
-  },
-  {
-   "text": "चिप कंपनी ब्रॉडकॉम ने ज़बरदस्त कमाई दिखाई है. तिमाही में कंपनी की आमदनी सत्तानवे प्रतिशत बढ़कर क़रीब साढ़े पैंतीस अरब डॉलर हो गई, जिसमें एआई चिप्स का बड़ा हिस्सा रहा. इसके बाद कंपनी के शेयर क़रीब पौने नौ प्रतिशत चढ़ गए.",
-   "headline": "ब्रॉडकॉम की कमाई में उछाल",
-   "ticker": "Broadcom revenue jumps 97% on AI chips",
-   "place": "अमेरिका",
-   "countries": [
-    "United States of America"
-   ],
-   "leader": "Hock_Tan",
-   "leader_name": "हॉक टैन",
-   "photo": "Integrated_circuit",
-   "n": 19,
-   "start": 281.993,
-   "dur": 13.602,
-   "photoFile": "p19.jpg",
-   "leaderFile": null
-  },
-  {
-   "text": "और आख़िर में अमेरिका से. राष्ट्रपति ट्रंप ने आदेश जारी करके चौबीस दिसंबर को सरकारी कर्मचारियों के लिए छुट्टी घोषित कर दी है. इससे अमेरिका के सरकारी कर्मचारियों को क्रिसमस पर चार दिन का लंबा वीकेंड मिलेगा.",
-   "headline": "चौबीस दिसंबर को सरकारी छुट्टी",
-   "ticker": "Trump gives federal workers Dec 24 off",
-   "place": "वॉशिंगटन",
-   "countries": [
-    "United States of America"
+    "Ukraine"
    ],
    "leader": "Donald_Trump",
    "leader_name": "डोनाल्ड ट्रंप",
    "photo": "White_House",
+   "n": 6,
+   "start": 107.73,
+   "dur": 15.912,
+   "photoFile": "p06.jpg",
+   "leaderFile": "l06.jpg"
+  },
+  {
+   "text": "भारत और कनाडा ने मुक्त व्यापार समझौते पर बातचीत पूरी कर ली है. प्रधानमंत्री मोदी के ओटावा दौरे में हुए इस समझौते से दोनों देशों के बीच पंचानवे फ़ीसदी से ज़्यादा व्यापार पर टैक्स घटेंगे या ख़त्म होंगे. दोनों देशों ने दो हज़ार तीस तक आपसी व्यापार पचास अरब डॉलर तक पहुँचाने का लक्ष्य रखा है.",
+   "headline": "भारत-कनाडा व्यापार समझौता",
+   "ticker": "India, Canada conclude free trade deal",
+   "place": "ओटावा",
+   "countries": [
+    "India",
+    "Canada"
+   ],
+   "leader": "Narendra_Modi",
+   "leader_name": "नरेंद्र मोदी",
+   "photo": "Parliament_Hill",
+   "n": 7,
+   "start": 124.092,
+   "dur": 18.732,
+   "photoFile": "p07.jpg",
+   "leaderFile": "l07.jpg"
+  },
+  {
+   "text": "इसराइल के नए प्रधानमंत्री गादी आइज़नकोट ने सात अक्टूबर के हमले में सुरक्षा चूक की जाँच के लिए सरकारी जाँच आयोग का एलान किया है. कैबिनेट सोमवार को इसे मंज़ूरी देगी. आइज़नकोट ने जी-बीस का न्योता ठुकराया है, और अगले हफ़्ते फ़्लोरिडा के मार-ए-लागो में ट्रंप से मिल सकते हैं.",
+   "headline": "सात अक्टूबर की जाँच का एलान",
+   "ticker": "Eisenkot announces Oct 7 state inquiry",
+   "place": "यरूशलम",
+   "countries": [
+    "Israel"
+   ],
+   "leader": "Gadi_Eisenkot",
+   "leader_name": "गादी आइज़नकोट",
+   "photo": "Knesset",
+   "n": 8,
+   "start": 143.273,
+   "dur": 17.272,
+   "photoFile": "p08.jpg",
+   "leaderFile": "l08.jpg"
+  },
+  {
+   "text": "सर्बिया में विस्फोटक फ़ैक्ट्री में हुए धमाकों में मरने वालों की संख्या बढ़कर तेरह हो गई है और सत्रह सौ से ज़्यादा लोग घायल हैं. सर्बिया ने तीन दिन के राष्ट्रीय शोक का एलान किया है. घायलों में इंडोनेशिया के सात नागरिक भी शामिल हैं.",
+   "headline": "सर्बिया धमाके में तेरह की मौत",
+   "ticker": "Serbia blast toll rises to 13, mourning declared",
+   "place": "बेलग्रेड",
+   "countries": [
+    "Serbia",
+    "Indonesia"
+   ],
+   "photo": "Belgrade",
+   "n": 9,
+   "start": 160.995,
+   "dur": 12.752,
+   "photoFile": "p09.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "यमन के अदन शहर में तटरक्षक बल के मुख्यालय पर ड्रोन हमला हुआ है. यमनी अधिकारियों के मुताबिक़ इस हमले में चार लोगों की मौत हो गई. इधर हूतियों ने सऊदी अरब के रियाद और जेद्दा पर भी हमलों का दावा किया है.",
+   "headline": "अदन में ड्रोन हमला, चार की मौत",
+   "ticker": "Drone strike on Aden coastguard HQ kills 4",
+   "place": "अदन",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "photo": "Aden",
+   "n": 10,
+   "start": 174.197,
+   "dur": 12.092,
+   "photoFile": "p10.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "इसराइल के क़ब्ज़े वाले वेस्ट बैंक में अवैध चौकियाँ हटाने गए सुरक्षाबलों पर यहूदी बाशिंदों ने हमला कर दिया. डेढ़ सौ से ज़्यादा बाशिंदे इसमें शामिल थे और नौ लोगों को गिरफ़्तार किया गया. सुरक्षाबलों ने तीन अवैध चौकियाँ गिरा दीं.",
+   "headline": "वेस्ट बैंक में सुरक्षाबलों पर हमला",
+   "ticker": "Settlers attack forces in West Bank, 9 held",
+   "place": "वेस्ट बैंक",
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "photo": "West_Bank",
+   "n": 11,
+   "start": 186.738,
+   "dur": 14.912,
+   "photoFile": "p11.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "ईरान में ईंधन संकट गहराता जा रहा है. राजधानी तेहरान में देश के सबसे बड़े शॉपिंग मॉल, ईरान मॉल, समेत बड़े मॉल्स की गैस सप्लाई काट दी गई है. तेहरान के एक अधिकारी ने गैस की कमी के लिए ट्रंप प्रशासन को ज़िम्मेदार ठहराया है.",
+   "headline": "ईरान में मॉल्स की गैस कटी",
+   "ticker": "Iran cuts gas to Tehran malls amid shortage",
+   "place": "तेहरान",
+   "countries": [
+    "Iran"
+   ],
+   "photo": "Iran_Mall",
+   "n": 12,
+   "start": 202.1,
+   "dur": 14.682,
+   "photoFile": "p12.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "उत्तर कोरिया ने जापान को चेतावनी दी है कि उसकी नई मिसाइल तैनाती को निशाना बनाया जाएगा. जापान ने हाल ही में होक्काइदो में अपनी नई मिसाइलें तैनात की हैं. इस पर रूस और चीन भी चिंता जता चुके हैं.",
+   "headline": "उत्तर कोरिया की जापान को चेतावनी",
+   "ticker": "North Korea warns Japan's missiles are targets",
+   "place": "प्योंगयांग",
+   "countries": [
+    "North Korea",
+    "Japan"
+   ],
+   "photo": "Pyongyang",
+   "n": 13,
+   "start": 217.232,
+   "dur": 11.392,
+   "photoFile": "p13.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "अमेरिका में एनवीडिया के चिप की तस्करी के एक बड़े मामले में आरोप तय किए गए हैं. मेगास्पीड नाम की कंपनी से जुड़े एक अधिकारी पर क़रीब ढाई अरब डॉलर के चिप्स की तस्करी का आरोप है. अमेरिका अपने आधुनिक एआई चिप्स को चीन पहुँचने से रोकने की कोशिश कर रहा है.",
+   "headline": "एनवीडिया चिप तस्करी का मामला",
+   "ticker": "US indicts exec in $2.5bn Nvidia chip smuggling case",
+   "place": "अमेरिका",
+   "countries": [
+    "United States of America",
+    "China"
+   ],
+   "photo": "Nvidia",
+   "n": 14,
+   "start": 229.073,
+   "dur": 16.412,
+   "photoFile": "p14.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "अमेरिका ने चीन से आए चार लाख अड़सठ हज़ार किलो से ज़्यादा रसायन ज़ब्त किए हैं. ये रसायन मेक्सिको के ड्रग कार्टेल्स के लिए भेजे जा रहे थे. इन रसायनों का इस्तेमाल नशीले पदार्थ बनाने में होता है.",
+   "headline": "कार्टेल्स के लिए रसायन ज़ब्त",
+   "ticker": "US seizes Chinese chemicals bound for cartels",
+   "place": "मेक्सिको",
+   "countries": [
+    "United States of America",
+    "China",
+    "Mexico"
+   ],
+   "photo": "Mexico–United_States_border",
+   "n": 15,
+   "start": 245.935,
+   "dur": 11.842,
+   "photoFile": "p15.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "अमेरिका के मिलवॉकी शहर में एक इस्लामिक सेंटर पर गोलीबारी हुई. उन्नीस साल के हमलावर को रोकने की कोशिश में एक स्वयंसेवी सुरक्षा गार्ड की जान चली गई. बाद में वहाँ मौजूद एक हथियारबंद व्यक्ति ने हमलावर को मार गिराया.",
+   "headline": "मिलवॉकी इस्लामिक सेंटर पर गोलीबारी",
+   "ticker": "Milwaukee Islamic center shooting, guard killed",
+   "place": "मिलवॉकी",
+   "countries": [
+    "United States of America"
+   ],
+   "photo": "Milwaukee",
+   "n": 16,
+   "start": 258.227,
+   "dur": 13.082,
+   "photoFile": "p16.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "सिंगापुर के चांगी एयरपोर्ट से जुड़े सत्रह लाख यात्रियों का निजी डेटा लीक हो गया है. सिंगापुर में एआई की मदद से होने वाले साइबर हमले तेज़ी से बढ़ रहे हैं. इसी वजह से वहाँ के साइबर सुरक्षा कर्मचारियों की साल के आख़िर की छुट्टियाँ रद्द कर दी गई हैं.",
+   "headline": "चांगी के यात्रियों का डेटा लीक",
+   "ticker": "Data of 1.7m Changi passengers leaked",
+   "place": "सिंगापुर",
+   "countries": [
+    "Singapore",
+    "Malaysia"
+   ],
+   "photo": "Singapore_Changi_Airport",
+   "n": 17,
+   "start": 271.759,
+   "dur": 14.012,
+   "photoFile": "p17.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "पाकिस्तान के उत्तर-पश्चिमी इलाक़े में बारिश के बाद एक घर की छत गिर गई. इस हादसे में चार बच्चों की मौत हो गई.",
+   "headline": "पाकिस्तान में छत गिरी, चार बच्चे मरे",
+   "ticker": "Roof collapse kills 4 children in NW Pakistan",
+   "place": "ख़ैबर पख़्तूनख़्वा",
+   "countries": [
+    "Pakistan"
+   ],
+   "photo": "Khyber_Pakhtunkhwa",
+   "n": 18,
+   "start": 286.22,
+   "dur": 7.272,
+   "photoFile": "p18.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "पश्चिम अफ़्रीकी देश सेनेगल की राजधानी डकार के ग्रां-योफ़ इलाक़े में एक इमारत गिर गई. इस हादसे में सात लोगों की मौत हो गई है.",
+   "headline": "डकार में इमारत गिरी, सात की मौत",
+   "ticker": "Building collapse in Dakar kills 7",
+   "place": "डकार",
+   "countries": [
+    "Senegal"
+   ],
+   "photo": "Dakar",
+   "n": 19,
+   "start": 293.942,
+   "dur": 8.422,
+   "photoFile": "p19.jpg",
+   "leaderFile": null
+  },
+  {
+   "text": "और आख़िर में, दुनिया की सबसे बुज़ुर्ग इंसान ब्रिटेन की एथल कैटरहम का एक सौ सत्रह साल की उम्र में निधन हो गया है. अब अमेरिका की एक सौ सोलह साल की नाओमी व्हाइटहेड दुनिया की सबसे बुज़ुर्ग इंसान मानी जा रही हैं.",
+   "headline": "सबसे बुज़ुर्ग महिला का निधन",
+   "ticker": "World's oldest person Ethel Caterham dies at 117",
+   "place": "ब्रिटेन",
+   "countries": [
+    "United Kingdom",
+    "United States of America"
+   ],
+   "photo": "Surrey",
    "n": 20,
-   "start": 296.044,
-   "dur": 11.832,
+   "start": 302.814,
+   "dur": 13.222,
    "photoFile": "p20.jpg",
-   "leaderFile": "l20.jpg"
+   "leaderFile": null
   }
  ]
 }
