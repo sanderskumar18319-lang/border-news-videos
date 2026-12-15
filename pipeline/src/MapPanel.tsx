@@ -15,7 +15,7 @@ export const canMap = (countries: string[] = []) =>
 // Hindi country names for the map label (English name shown if missing)
 const HI: Record<string, string> = {
   'United States of America': 'अमेरिका', 'Russia': 'रूस', 'Ukraine': 'यूक्रेन', 'Israel': 'इसराइल', 'Palestine': 'फ़लस्तीन', 'Iran': 'ईरान', 'Iraq': 'इराक़',
-  'Saudi Arabia': 'सऊदी अरब', 'Yemen': 'यमन', 'Syria': 'सीरिया', 'Lebanon': 'लेबनान', 'Jordan': 'जॉर्डन', 'Egypt': 'मिस्र', 'Turkey': 'तुर्की', 'Qatar': 'क़तर',
+  'Saudi Arabia': 'सऊदी अरब', 'Yemen': 'यमन', 'Syria': 'सीरिया', 'Lebanon': 'लेबनान', 'Jordan': 'जॉर्डन', 'Egypt': 'मिस्र', 'Turkey': 'तुर्की', 'Qatar': 'क़तर', 'Ghana': 'घाना',
   'United Arab Emirates': 'यूएई', 'Oman': 'ओमान', 'Kuwait': 'कुवैत', 'Bahrain': 'बहरीन', 'United Kingdom': 'ब्रिटेन', 'France': 'फ़्रांस', 'Germany': 'जर्मनी',
   'Italy': 'इटली', 'Spain': 'स्पेन', 'Portugal': 'पुर्तगाल', 'Poland': 'पोलैंड', 'Sweden': 'स्वीडन', 'Norway': 'नॉर्वे', 'Finland': 'फ़िनलैंड', 'Denmark': 'डेनमार्क',
   'Netherlands': 'नीदरलैंड', 'Belgium': 'बेल्जियम', 'Switzerland': 'स्विट्ज़रलैंड', 'Austria': 'ऑस्ट्रिया', 'Czechia': 'चेक गणराज्य', 'Hungary': 'हंगरी', 'Romania': 'रोमानिया',
